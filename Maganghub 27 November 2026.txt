@@ -1,0 +1,19 @@
+Maganghub 27 November 2026
+Maiharsa Muara
+
+Main Topic : Membuat styling untuk bagian halaman Utama eccomerce shopee.
+
+- class utility adalah class yang berfungsi untuk melakukan persis satu hal saja
+- semua style bisa dibuat langsung di file html
+- utility preflight auto reset style itu bawaan tailwind jadi kaya padding dan margin dll sudah kereset
+- bisa langsung simpen interaksi di class kaya misal hover
+- interaktif itu bisa hover, focus, active dan lainnya
+- bisa untuk pseudo elemen juga kaya before,after,placeholder,file
+- pakai prefix untuk membuat semua ukuran layer yang ditampilkan stylenya sama
+- bedanya dengan bootsrap karna dia itu UI framework
+- ada konsep Namanya BEM (block, element and modifiers) 
+- block itu elemen yang berdiri sendiri dan punya makna sendiri
+- element itu part dari block dan gabisa berdiri sendiri
+- modifier untuk memodifikasi elemen
+- separation of concern itu css bergantung pada html sedangan mixing of concern itu kebalikannya
+- bisa buat component untuk beberapa utility menggunakan apply di style css nya

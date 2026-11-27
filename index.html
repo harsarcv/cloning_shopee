@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopee Indonesia | Belanja Online Terlengkap dan Terpercaya</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <style>
+      * {
+        border: 1px solid black;
+      }
+    </style> -->
+  </head>
+  <body class="bg-gray-100">
+    <header
+      class="bg-linear-to-b from-[#ff4035] to-[#ff6426] sticky top-0 z-50 h-48"
+    >
+      <nav
+        aria-label="Navigasi atas"
+        class="pt-2 px-8 mr-2 text-xl text-white font-thin flex justify-between"
+      >
+        <ul class="flex gap-4">
+          <li><a href="#">Seller Centre</a></li>
+          <li>|</li>
+          <li><a href="#">Download</a></li>
+          <li>|</li>
+          <li><a href="#">Ikuti Kami</a></li>
+        </ul>
+        <ul class="flex gap-6">
+          <li><a href="#">Notifikasi</a></li>
+          <li><a href="#">Bantuan</a></li>
+          <li><a href="#">Bahasa Indonesia</a></li>
+          <li>
+            <a href="#"><strong>Maiharsa</strong></a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="w-auto pt-8 pr-30 px-8 h-40 text-xl text-white flex">
+        <a class="w-60 h-25" href="/" aria-label="Shopee Beranda"
+          ><img src="assets\image\shopee_logo.png" alt="Shopee"
+        /></a>
+
+        <div class="flex flex-1 flex-col gap-3 ml-10 mr-14 h-30">
+          <form class="flex w-full bg-white rounded-xl" role="search">
+            <input
+              class="flex-1 h-18 text-gray-900 text-2xl pl-5"
+              type="search"
+              id="search-product"
+              name="q"
+              placeholder="Cari Produk ..."
+            />
+            <button class="w-20 m-1 bg-orange-600 rounded-xl" type="submit">
+              Cari
+            </button>
+          </form>
+
+          <nav class="aria-label" ="Pencarian populer">
+            <ul class="flex gap-4 font-thin">
+              <li><a href="#">Heura Noir Blanc</a></li>
+              <li><a href="#">Guitar Electric</a></li>
+              <li><a href="#">Baju Pria Double Layer</a></li>
+              <li><a href="#">Memory Card 128GB</a></li>
+              <li><a href="#">Celana Coklat Tua Pria</a></li>
+              <li><a href="#">SanDisk Extreme Pro</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <a
+          class="h-12 justify-center flex mt-4 mr-8"
+          href="#"
+          aria-label="Keranjang belanja"
+          ><img class="invert" src="assets\icons\shopping-cart.svg" />
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="h-162 bg-white">
+        <section class="pt-12 p-8 flex gap-2" aria-label="Promosi Shopee">
+          <div class="w-300">
+            <a class="block w-full h-full" href="#">
+              <img
+                class="w-full h-full object-cover"
+                src="assets\image\banner-lokal.png"
+                alt="Shopee Pilih Lokal, tempat belanja produk lokal Indonesia"
+              />
+            </a>
+          </div>
+
+          <div class="w-160 h-100 flex flex-col gap-2">
+            <a class="flex-1 min-h-0" href="#">
+              <img
+                class="w-full h-full object-cover"
+                src="assets\image\banner-mall.png"
+                alt="Shopee Mall 100% Ori"
+              />
+            </a>
+
+            <a class="flex-1 min-h-0" href="#">
+              <img
+                class="w-full h-full object-cover"
+                src="assets\image\banner-barokah.png"
+                alt="Shopee Barokah, diskon dan voucher kebutuhan Islami"
+              />
+            </a>
+          </div>
+        </section>
+
+        <nav class="px-8 font-thin text-xl" aria-label="Layanan Shopee">
+          <ul class="flex justify-between gap-10 h-40">
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Shopee Pilih Lokal</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Shopee Mall</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Pulsa & Tagihan</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Flash Sale</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Shopee Supermarket</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Dikelola Shopee</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">FitCheck Diskon 25%</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Gratis Ongkir dan Voucher</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Shopee Barokah</span>
+              </a>
+            </li>
+
+            <li class="flex-1">
+              <a href="#" class="flex flex-col items-center gap-2">
+                <div
+                  class="w-22 h-22 border border-gray-200 rounded-xl flex items-center justify-center"
+                >
+                  <img
+                    class="w-16 h-16 object-contain"
+                    src="assets/icons/shopping-bag.svg"
+                    alt=""
+                  />
+                </div>
+                <span class="block text-center">Semua Promo</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="mt-10 mx-8 bg-white" aria-labelledby="category-heading">
+        <h2
+          class="font-bold text-2xl text-gray-500 py-6 pl-8 border-b border-gray-300"
+          id="category-heading"
+        >
+          KATEGORI
+        </h2>
+
+        <ul class="grid grid-cols-10 divide-x divide-y divide-gray-300 text-xl">
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (1).png"
+                alt=""
+              />
+              <span class="mt-3 mb-7">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (2).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (3).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (4).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (5).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (6).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (7).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (8).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (9).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (10).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (11).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (12).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (13).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="mt-4 w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (14).png"
+                alt=""
+              />
+              <span class="mt-3 mb-7">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (15).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (16).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (17).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (18).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (19).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="flex flex-col items-center text-center mt-4" href="#">
+              <img
+                class="w-36 h-36 rounded-full object-cover p-1 bg-gray-100"
+                src="assets\image\kategori\kategori_icon (20).png"
+                alt=""
+              />
+              <span class="mt-3">Elektronik</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- <section aria-labelledby="flash-sale-heading">
+        <header>
+          <h2 id="flash-sale-heading">Flash Sale</h2>
+
+          <p>
+            Berakhir dalam
+            <time datetime="PT2H27M26S">02:27:26</time>
+          </p>
+
+          <a href="#">Lihat Semua</a>
+        </header>
+
+        <ul>
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/flash-product-1.jpg" alt="Parfum pria" />
+
+                <h3>Parfum Pria Eau de Parfum</h3>
+
+                <p>Rp97.300</p>
+              </a>
+
+              <p>Stok terbatas</p>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/flash-product-2.jpg" alt="Produk elektronik" />
+
+                <h3>Headset Bluetooth</h3>
+
+                <p>Rp45.000</p>
+              </a>
+
+              <p>Terjual 80%</p>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img
+                  src="assets/flash-product-3.jpg"
+                  alt="Produk perawatan wajah"
+                />
+
+                <h3>Facial Wash</h3>
+
+                <p>Rp25.000</p>
+              </a>
+
+              <p>Stok terbatas</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="best-selling-heading">
+        <header>
+          <h2 id="best-selling-heading">Produk Terlaris</h2>
+          <a href="#">Lihat Semua</a>
+        </header>
+
+        <ul>
+          <li>
+            <article>
+              <a href="#">
+                <img
+                  src="assets/best-product-1.jpg"
+                  alt="Sepatu sneakers pria"
+                />
+                <span>TOP</span>
+                <h3>Sepatu Sneakers Pria</h3>
+                <p>Terjual 10rb+ / bulan</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img
+                  src="assets/best-product-2.jpg"
+                  alt="Tas selempang wanita"
+                />
+                <span>TOP</span>
+                <h3>Tas Selempang Wanita</h3>
+                <p>Terjual 8rb+ / bulan</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img
+                  src="assets/best-product-3.jpg"
+                  alt="Botol minum stainless"
+                />
+                <span>TOP</span>
+                <h3>Botol Minum Stainless</h3>
+                <p>Terjual 5rb+ / bulan</p>
+              </a>
+            </article>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="recommendation-heading">
+        <header>
+          <h2 id="recommendation-heading">Rekomendasi</h2>
+        </header>
+
+        <ul>
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-1.jpg" alt="Kaos polos pria" />
+                <h3>Kaos Polos Pria Premium</h3>
+                <p>Rp45.000</p>
+                <p>Terjual 1,2rb</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img
+                  src="assets/recommendation-2.jpg"
+                  alt="Headphone wireless"
+                />
+                <h3>Headphone Wireless Bluetooth</h3>
+                <p>Rp89.000</p>
+                <p>Terjual 850</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-3.jpg" alt="Tas ransel" />
+                <h3>Tas Ransel Casual</h3>
+                <p>Rp120.000</p>
+                <p>Terjual 2rb+</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-4.jpg" alt="Botol minum" />
+                <h3>Botol Minum Stainless</h3>
+                <p>Rp35.000</p>
+                <p>Terjual 500</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-5.jpg" alt="Jam tangan pria" />
+                <h3>Jam Tangan Pria</h3>
+                <p>Rp75.000</p>
+                <p>Terjual 900</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-6.jpg" alt="Sepatu sneakers" />
+                <h3>Sepatu Sneakers Casual</h3>
+                <p>Rp150.000</p>
+                <p>Terjual 1rb+</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-7.jpg" alt="Lampu tidur" />
+                <h3>Lampu Tidur LED</h3>
+                <p>Rp28.000</p>
+                <p>Terjual 700</p>
+              </a>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <a href="#">
+                <img src="assets/recommendation-8.jpg" alt="Dompet pria" />
+                <h3>Dompet Pria Minimalis</h3>
+                <p>Rp39.000</p>
+                <p>Terjual 600</p>
+              </a>
+            </article>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="shopee-info-heading">
+        <h2 id="shopee-info-heading">Shopee Indonesia</h2>
+
+        <div>
+          <h3>Tentang Shopee</h3>
+          <p>
+            Shopee merupakan platform belanja online yang menyediakan berbagai
+            kebutuhan produk untuk pengguna.
+          </p>
+          <a href="#">Selengkapnya</a>
+        </div>
+
+        <div>
+          <h3>Layanan Pelanggan</h3>
+          <ul>
+            <li><a href="#">Pusat Bantuan</a></li>
+            <li><a href="#">Cara Berbelanja</a></li>
+            <li><a href="#">Cara Pembayaran</a></li>
+            <li><a href="#">Pengembalian Barang</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Ikuti Kami</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="category-directory-heading">
+        <h2 id="category-directory-heading">Direktori Kategori</h2>
+
+        <ul>
+          <li><a href="#">Elektronik</a></li>
+          <li><a href="#">Komputer & Aksesoris</a></li>
+          <li><a href="#">Handphone & Aksesoris</a></li>
+          <li><a href="#">Pakaian Pria</a></li>
+          <li><a href="#">Pakaian Wanita</a></li>
+          <li><a href="#">Sepatu</a></li>
+          <li><a href="#">Tas</a></li>
+          <li><a href="#">Perawatan & Kecantikan</a></li>
+          <li><a href="#">Makanan & Minuman</a></li>
+          <li><a href="#">Perlengkapan Rumah</a></li>
+          <li><a href="#">Otomotif</a></li>
+          <li><a href="#">Olahraga & Outdoor</a></li>
+        </ul>
+      </section>
+      <section aria-label="Informasi Shopee">
+        <div>
+          <section aria-labelledby="customer-service-heading">
+            <h2 id="customer-service-heading">Layanan Pelanggan</h2>
+            <ul>
+              <li><a href="#">Bantuan</a></li>
+              <li><a href="#">Metode Pembayaran</a></li>
+              <li><a href="#">ShopeePay</a></li>
+              <li><a href="#">Koin Shopee</a></li>
+              <li><a href="#">Lacak Pesanan Pembeli</a></li>
+              <li><a href="#">Lacak Pengiriman Penjual</a></li>
+              <li><a href="#">Gratis Ongkir</a></li>
+              <li><a href="#">Pengembalian Barang & Dana</a></li>
+              <li><a href="#">Garansi Shopee</a></li>
+              <li><a href="#">XTRA Aman</a></li>
+              <li><a href="#">Hubungi Kami</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="explore-shopee-heading">
+            <h2 id="explore-shopee-heading">Jelajahi Shopee</h2>
+            <ul>
+              <li><a href="#">Tentang Kami</a></li>
+              <li><a href="#">Karir</a></li>
+              <li><a href="#">Kebijakan</a></li>
+              <li><a href="#">Kebijakan Privasi Shopee</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Shopee Mall</a></li>
+              <li><a href="#">Seller Centre</a></li>
+              <li><a href="#">Flash Sale</a></li>
+              <li><a href="#">Kontak Media</a></li>
+              <li><a href="#">Shopee Affiliate</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="payment-heading">
+            <h2 id="payment-heading">Pembayaran</h2>
+            <ul>
+              <li><img src="assets/payment/alfamart.png" alt="Alfamart" /></li>
+              <li><img src="assets/payment/alfamidi.png" alt="Alfamidi" /></li>
+              <li>
+                <img src="assets/payment/indomaret.png" alt="Indomaret" />
+              </li>
+              <li><img src="assets/payment/bca.png" alt="BCA" /></li>
+              <li><img src="assets/payment/bni.png" alt="BNI" /></li>
+              <li><img src="assets/payment/bri.png" alt="BRI" /></li>
+              <li><img src="assets/payment/bsi.png" alt="BSI" /></li>
+              <li><img src="assets/payment/cimb.png" alt="CIMB Niaga" /></li>
+              <li><img src="assets/payment/danamon.png" alt="Danamon" /></li>
+              <li><img src="assets/payment/mandiri.png" alt="Mandiri" /></li>
+              <li>
+                <img src="assets/payment/mastercard.png" alt="Mastercard" />
+              </li>
+              <li><img src="assets/payment/visa.png" alt="Visa" /></li>
+            </ul>
+
+            <h2>Pengiriman</h2>
+            <ul>
+              <li><img src="assets/shipping/anteraja.png" alt="Anteraja" /></li>
+              <li>
+                <img src="assets/shipping/bluеbird.png" alt="Bluebird Kirim" />
+              </li>
+              <li><img src="assets/shipping/gosend.png" alt="GoSend" /></li>
+              <li><img src="assets/shipping/grab.png" alt="GrabExpress" /></li>
+              <li><img src="assets/shipping/jne.png" alt="JNE" /></li>
+              <li><img src="assets/shipping/jnt.png" alt="J&T Cargo" /></li>
+              <li>
+                <img src="assets/shipping/ninja.png" alt="Ninja Xpress" />
+              </li>
+              <li><img src="assets/shipping/pos.png" alt="Pos Indonesia" /></li>
+              <li><img src="assets/shipping/sicepat.png" alt="SiCepat" /></li>
+              <li><img src="assets/shipping/spx.png" alt="SPX Express" /></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="social-heading">
+            <h2 id="social-heading">Ikuti Kami</h2>
+            <ul>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Kampus Shopee</a></li>
+            </ul>
+
+            <h2>Keamanan</h2>
+            <img
+              src="assets/security-certificate.png"
+              alt="Sertifikasi keamanan Shopee"
+            />
+          </section>
+
+          <section aria-labelledby="download-heading">
+            <h2 id="download-heading">Download Aplikasi Shopee</h2>
+            <img
+              src="assets/shopee-qr-code.png"
+              alt="QR Code untuk mengunduh aplikasi Shopee"
+            />
+
+            <ul>
+              <li><a href="#">App Store</a></li>
+              <li><a href="#">Google Play</a></li>
+              <li><a href="#">AppGallery</a></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <p>© 2026 Shopee. Hak Cipta Dilindungi.</p>
+
+        <nav aria-label="Negara dan wilayah">
+          <span>Negara:</span>
+          <ul>
+            <li><a href="#">Singapura</a></li>
+            <li><a href="#">Indonesia</a></li>
+            <li><a href="#">Malaysia</a></li>
+            <li><a href="#">Thailand</a></li>
+            <li><a href="#">Vietnam</a></li>
+            <li><a href="#">Filipina</a></li>
+            <li><a href="#">Brasil</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html> -->
+    </main>
+  </body>
+</html>
