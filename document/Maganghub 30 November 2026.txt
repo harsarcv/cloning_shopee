@@ -1,0 +1,16 @@
+Maganghub 30 November 2026
+Maiharsa Muara
+
+Main Topic : Lanjut styling untuk bagian halaman Utama dan detail produk eccomerce shopee dengan tailwind.
+
+- Melanjutkan styling halaman utama pada bagian flash sale
+- Melanjutkan styling halaman utama pada bagian produk terlaris
+- Melanjutkan styling halaman utama pada bagian rekomendasi
+- Melanjutkan styling halaman utama pada bagian footer
+- Membuat halaman detail produk
+- Menerapkan komponen header dan footer dari halaman utama ke halaman detail produk
+- Membagi struktur halaman detail produk menjadi beberapa bagian
+- Melakukan styling bagian informasi produk dan toko
+- Melakukan styling bagian spesifikasi produk
+- Melakukan styling bagian rekomendasi produk
+- Melakukan perbaikan kecil (minor fixes) dan penyelesaian bug (bug fixing)
