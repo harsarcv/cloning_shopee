@@ -1,0 +1,9 @@
+Maganghub 1 Desember 2026
+Maiharsa Muara
+
+Main Topic : Membuat responsive tailwind
+
+- box decoration break itu render decoration ke line yang berbeda
+- bedanya klo slice itu efek efeknya diterapkan ke seluruh elemen jadi satu sedangkan klo clone setiap elemen anakannya ada efeknya
+- box sizing buat ngitung ukuran total elemen
+- kalo box-border itu border nya udh termasuk total size kalo box-content itu nanti klo ada border itu dia total size nya jadi nambah

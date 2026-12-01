@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" class="w-full max-w-full overflow-x-clip">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,14 +7,14 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
 
-  <body class="bg-gray-100">
+  <body class="w-full max-w-full min-w-0 overflow-x-clip bg-gray-100">
     <header
       class="bg-linear-to-b from-[#ff4035] to-[#ff6426] sticky top-0 z-50 w-full"
     >
-      <div class="max-w-300 w-full mx-auto px-4">
+      <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
         <nav
           aria-label="Navigasi atas"
-          class="pt-2 text-xs sm:text-sm font-thin text-white flex justify-between items-center"
+          class="hidden sm:flex pt-2 text-xs lg:text-sm font-thin text-white justify-between items-center"
         >
           <ul class="hidden sm:flex gap-2">
             <li><a href="#">Seller Centre</a></li>
@@ -34,21 +34,26 @@
           </ul>
         </nav>
 
-        <div class="flex items-center gap-3 sm:gap-5 lg:gap-8 pt-4 pb-2">
+        <div
+          class="flex items-center gap-2 sm:gap-4 lg:gap-8 py-2 sm:pt-6 sm:pb-3"
+        >
           <a
-            class="w-24 sm:w-28 lg:w-36 shrink-0"
+            class="w-20 sm:w-24 lg:w-36 shrink-0"
             href="/"
             aria-label="Shopee Beranda"
           >
             <img
-              class="pb-5 w-full"
+              class="w-full sm:pb-5"
               src="assets/image/shopee_logo.png"
               alt="Shopee"
             />
           </a>
 
-          <div class="flex-1 min-w-0 flex flex-col gap-2">
-            <form class="flex w-full bg-white rounded-sm" role="search">
+          <div class="flex-1 min-w-0 flex flex-col gap-1 sm:gap-2">
+            <form
+              class="flex w-full max-w-220 bg-white rounded-sm min-w-0"
+              role="search"
+            >
               <input
                 class="flex-1 min-w-0 h-9 sm:h-10 text-gray-900 text-xs sm:text-sm pl-3 outline-none"
                 type="search"
@@ -67,7 +72,7 @@
 
             <nav aria-label="Pencarian populer">
               <ul
-                class="flex gap-2 sm:gap-3 text-[9px] sm:text-xs text-white font-light overflow-hidden whitespace-nowrap"
+                class="hidden sm:flex gap-2 lg:gap-3 text-[9px] sm:text-xs text-white font-light overflow-hidden whitespace-nowrap"
               >
                 <li><a href="#">Heura Noir Blanc</a></li>
                 <li><a href="#">Memory Card Kamera SanDisk</a></li>
@@ -85,7 +90,7 @@
             aria-label="Keranjang belanja"
           >
             <img
-              class="w-6 ml-8 mr-16 pb-2 invert"
+              class="w-5 sm:w-6 sm:ml-2 lg:ml-4 lg:mr-10 sm:mr-0 pb-1 sm:pb-2 invert"
               src="assets/icons/shopping-cart.svg"
               alt=""
             />
@@ -94,26 +99,31 @@
       </div>
     </header>
 
-    <main id="main-content">
-      <section class="bg-white border-b border-gray-200">
-        <div class="max-w-300 mx-auto px-4 pt-6">
+    <main
+      id="main-content"
+      class="block w-full max-w-full min-w-0 overflow-x-clip"
+    >
+      <section class="w-full min-w-0 bg-white border-b border-gray-200">
+        <div
+          class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-3 sm:pt-7"
+        >
           <section
-            class="grid grid-cols-[2fr_1fr] gap-1 h-53s"
+            class="grid grid-cols-1 sm:grid-cols-[2fr_1fr] gap-1 sm:h-auto sm:aspect-[5.05/1] overflow-hidden"
             aria-label="Promosi Shopee"
           >
             <a href="#" class="min-w-0 overflow-hidden">
               <img
                 class="w-full h-full object-cover"
-                src="assets/image/banner-lokal.png"
+                src="assets/image/banner-lokal.webp"
                 alt="Shopee Pilih Lokal, tempat belanja produk lokal Indonesia"
               />
             </a>
 
-            <div class="grid grid-rows-2 gap-1 min-w-0">
+            <div class="hidden sm:grid grid-rows-2 gap-1 min-w-0">
               <a href="#" class="overflow-hidden">
                 <img
                   class="w-full h-full object-cover"
-                  src="assets/image/banner-mall.png"
+                  src="assets/image/banner-mall.webp"
                   alt="Shopee Mall 100% Ori"
                 />
               </a>
@@ -121,22 +131,24 @@
               <a href="#" class="overflow-hidden">
                 <img
                   class="w-full h-full object-cover"
-                  src="assets/image/banner-barokah.png"
+                  src="assets/image/banner-barokah.webp"
                   alt="Shopee Barokah, diskon dan voucher kebutuhan Islami"
                 />
               </a>
             </div>
           </section>
 
-          <nav class="pt-4 pb-2" aria-label="Layanan Shopee">
-            <ul class="grid grid-cols-10 gap-3 text-sm leading-4">
+          <nav class="pt-4 sm:pt-5 pb-2" aria-label="Layanan Shopee">
+            <ul
+              class="grid grid-cols-5 sm:grid-cols-5 md:grid-cols-10 gap-x-2 gap-y-4 sm:gap-3 text-[10px] sm:text-xs lg:text-sm leading-tight"
+            >
               <li>
                 <a
                   href="#"
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-9 h-9 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -154,7 +166,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -172,7 +184,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -190,7 +202,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -208,7 +220,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -226,7 +238,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -244,7 +256,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -262,7 +274,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -280,7 +292,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -298,7 +310,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-11 h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -314,9 +326,14 @@
         </div>
       </section>
 
-      <section class="bg-gray-100">
-        <div class="max-w-300 mt-6 mx-auto px-4">
-          <section class="bg-white" aria-labelledby="category-heading">
+      <section class="w-full min-w-0 bg-gray-100">
+        <div
+          class="w-full min-w-0 max-w-300 mt-3 sm:mt-6 mx-auto px-3 sm:px-4 lg:px-6"
+        >
+          <section
+            class="w-full min-w-0 bg-white"
+            aria-labelledby="category-heading"
+          >
             <h2
               class="text-base font-semibold text-gray-500 py-4 pl-5 border-b border-gray-200"
               id="category-heading"
@@ -325,12 +342,15 @@
             </h2>
 
             <ul
-              class="grid grid-cols-10 divide-x divide-y divide-gray-100 text-sm"
+              class="grid grid-cols-4 sm:grid-cols-5 lg:grid-cols-10 divide-x divide-y divide-gray-100 text-[11px] sm:text-xs lg:text-sm"
             >
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (1).webp"
                     alt=""
                   />
@@ -339,9 +359,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (2).webp"
                     alt=""
                   />
@@ -350,9 +373,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (3).webp"
                     alt=""
                   />
@@ -361,9 +387,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (4).webp"
                     alt=""
                   />
@@ -372,9 +401,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (5).webp"
                     alt=""
                   />
@@ -383,9 +415,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (6).webp"
                     alt=""
                   />
@@ -394,9 +429,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (7).webp"
                     alt=""
                   />
@@ -405,9 +443,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (8).webp"
                     alt=""
                   />
@@ -416,9 +457,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (9).webp"
                     alt=""
                   />
@@ -427,9 +471,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (10).webp"
                     alt=""
                   />
@@ -438,9 +485,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (11).webp"
                     alt=""
                   />
@@ -449,9 +499,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (12).webp"
                     alt=""
                   />
@@ -460,9 +513,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (13).webp"
                     alt=""
                   />
@@ -471,9 +527,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (14).webp"
                     alt=""
                   />
@@ -482,9 +541,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (15).webp"
                     alt=""
                   />
@@ -493,9 +555,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (16).webp"
                     alt=""
                   />
@@ -504,9 +569,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (17).webp"
                     alt=""
                   />
@@ -515,9 +583,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (18).webp"
                     alt=""
                   />
@@ -526,9 +597,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (19).webp"
                     alt=""
                   />
@@ -537,9 +611,12 @@
               </li>
 
               <li>
-                <a class="flex flex-col items-center text-center p-3" href="#">
+                <a
+                  class="flex flex-col items-center text-center p-2 sm:p-3 gap-1"
+                  href="#"
+                >
                   <img
-                    class="w-20 h-20 object-cover"
+                    class="w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain"
                     src="assets\image\kategori\kategori (20).webp"
                     alt=""
                   />
@@ -551,17 +628,17 @@
         </div>
       </section>
 
-      <section class="bg-gray-100">
-        <div class="max-w-300 w-full mx-auto px-4">
+      <section class="w-full min-w-0 bg-gray-100">
+        <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
           <section
-            class="mt-6 bg-white p-4"
+            class="mt-3 sm:mt-6 bg-white p-3 sm:p-4"
             aria-labelledby="flash-sale-heading"
           >
             <header class="flex items-center justify-between mb-5">
               <div class="flex items-center gap-3">
                 <h2
                   id="flash-sale-heading"
-                  class="text-xl font-bold italic text-[#ff4b35]"
+                  class="text-base sm:text-xl font-bold italic text-[#ff4b35]"
                 >
                   <strong>FLASH</strong> SALE
                 </h2>
@@ -584,7 +661,9 @@
               </a>
             </header>
 
-            <ul class="grid grid-cols-6 gap-6">
+            <ul
+              class="grid min-w-0 grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 lg:gap-6 pb-2"
+            >
               <li>
                 <article>
                   <a href="post.html" class="block">
@@ -603,7 +682,7 @@
 
                     <h3 class="sr-only">Parfum Pria Eau de Parfum</h3>
                     <p
-                      class="text-center text-lg text-[post.htmlff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp97.300
                     </p>
@@ -635,7 +714,7 @@
 
                     <h3 class="sr-only">Headset Bluetooth</h3>
                     <p
-                      class="text-center text-lg text-[#ff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp45.000
                     </p>
@@ -667,7 +746,7 @@
 
                     <h3 class="sr-only">Facial Wash</h3>
                     <p
-                      class="text-center text-lg text-[#ff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp25.000
                     </p>
@@ -691,7 +770,7 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-lg text-[#ff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp159.800
                     </p>
@@ -714,7 +793,7 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-lg text-[#ff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp1.600.000
                     </p>
@@ -737,7 +816,7 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-lg text-[#ff4b35] font-semibold mt-3"
+                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
                     >
                       Rp677.500
                     </p>
@@ -754,9 +833,12 @@
         </div>
       </section>
 
-      <section class="bg-gray-100">
-        <div class="max-w-300 mx-auto px-4">
-          <section class="mt-6 bg-white" aria-labelledby="best-selling-heading">
+      <section class="w-full min-w-0 bg-gray-100">
+        <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
+          <section
+            class="w-full min-w-0 mt-6 bg-white"
+            aria-labelledby="best-selling-heading"
+          >
             <header
               class="flex items-center justify-between px-5 py-4 border-b border-gray-100"
             >
@@ -767,12 +849,14 @@
                 Produk Terlaris
               </h2>
 
-              <a href="#" class="text-sm text-[#ee4d2d]">
+              <a href="#" class="text-xs sm:text-sm text-[#ee4d2d]">
                 Lihat Semua <span>›</span>
               </a>
             </header>
 
-            <ul class="grid grid-cols-6 gap-5 p-5">
+            <ul
+              class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 lg:gap-5 p-3 sm:p-5"
+            >
               <li>
                 <article>
                   <a href="post.html" class="block">
@@ -796,7 +880,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       Hijab Paris Premium
                     </h3>
                   </a>
@@ -826,7 +912,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       Gitar Listrik
                     </h3>
                   </a>
@@ -856,7 +944,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       Parfum Scarlett
                     </h3>
                   </a>
@@ -886,7 +976,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       Lip Cream
                     </h3>
                   </a>
@@ -916,7 +1008,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       Mouse Wireless
                     </h3>
                   </a>
@@ -946,7 +1040,9 @@
                       </p>
                     </div>
 
-                    <h3 class="mt-5 text-base font-semibold text-gray-600">
+                    <h3
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                    >
                       The Ordinary Skincare
                     </h3>
                   </a>
@@ -957,8 +1053,8 @@
         </div>
       </section>
 
-      <section class="bg-gray-100">
-        <div class="max-w-300 mx-auto px-4">
+      <section class="w-full min-w-0 bg-gray-100">
+        <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
           <section
             class="mt-6 bg-white"
             aria-labelledby="recommendation-heading"
@@ -972,7 +1068,9 @@
               </h2>
             </header>
 
-            <ul class="grid bg-gray-100 grid-cols-6 gap-2 p-1">
+            <ul
+              class="grid bg-gray-100 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3 p-1 sm:p-2"
+            >
               <li>
                 <article
                   class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
@@ -990,12 +1088,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Sepatu Olahraga Pria Diadora Original
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp199.900</p>
-                        <p class="text-xs text-gray-700">229 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp199.900
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          229 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KAB. PEMALANG
@@ -1022,12 +1126,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Bass Elektrik Merk Ibanez Warna Hitam
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp545.000</p>
-                        <p class="text-xs text-gray-700">3RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp545.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          3RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KOTA JAKARTA BARAT
@@ -1054,12 +1164,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Kaos Oversize Unisex Premium
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp98.600</p>
-                        <p class="text-xs text-gray-700">39 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp98.600
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          39 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KAB. BOGOR</p>
                     </div>
@@ -1084,12 +1200,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Yamaha NMAX Neo S Matte Blue
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp35.455.000</p>
-                        <p class="text-xs text-gray-700">11 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp35.455.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          11 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KOTA JAKARTA SELATAN
@@ -1116,12 +1238,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         KingMa Battery Compatible Original
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp363.899</p>
-                        <p class="text-xs text-gray-700">439 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp363.899
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          439 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KOTA JAKARTA BARAT
@@ -1148,12 +1276,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Tas Selempang Pria Nylon Premium
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp47.397</p>
-                        <p class="text-xs text-gray-700">10RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp47.397
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          10RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KAB. BANDUNG</p>
                     </div>
@@ -1178,12 +1312,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Heura Signature Forget Me Not
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp108.801</p>
-                        <p class="text-xs text-gray-700">10RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp108.801
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          10RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KAB. BEKASI</p>
                     </div>
@@ -1208,12 +1348,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Robot M206 Mouse Wireless 2.4GHz
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp58.499</p>
-                        <p class="text-xs text-gray-700">10RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp58.499
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          10RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KAB. TANGERANG
@@ -1240,12 +1386,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Celana Jeans Wanita Unisex Wisker
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp78.000</p>
-                        <p class="text-xs text-gray-700">9RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp78.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          9RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KAB. PEKALONGAN
@@ -1272,12 +1424,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Himalaya Purifying Neem Face Wash
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp16.454</p>
-                        <p class="text-xs text-gray-700">2RB+ terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp16.454
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          2RB+ terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1302,12 +1460,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Logam Mulia Antam 3 Gram
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp9.599.460</p>
-                        <p class="text-xs text-gray-700">300 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp9.599.460
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          300 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">
                         KOTA JAKARTA UTARA
@@ -1334,12 +1498,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1364,12 +1534,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1394,12 +1570,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1424,12 +1606,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1454,12 +1642,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1484,12 +1678,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1514,12 +1714,18 @@
                       >
                     </div>
                     <div class="p-2 bg-white">
-                      <h3 class="text-sm text-gray-800 line-clamp-2">
+                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
-                      <div class="flex items-center justify-between mt-3">
-                        <p class="text-sm text-[#ee4d2d]">Rp485.000</p>
-                        <p class="text-xs text-gray-700">455 terjual</p>
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
+                      >
+                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                          Rp485.000
+                        </p>
+                        <p class="text-[10px] sm:text-xs text-gray-700">
+                          455 terjual
+                        </p>
                       </div>
                       <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
                     </div>
@@ -1538,8 +1744,10 @@
           </button>
         </div>
       </section>
-      <section class="bg-white border-t-4 border-[#ee4d2d]">
-        <div class="max-w-300 mx-auto px-4 py-8">
+      <section class="w-full min-w-0 bg-white border-t-4 border-[#ee4d2d]">
+        <div
+          class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 py-6 sm:py-8"
+        >
           <div class="text-xs text-gray-500 leading-relaxed">
             <h2 class="text-sm font-semibold text-gray-600 mb-3">
               Shopee Indonesia - Jual Beli Online
@@ -1636,12 +1844,14 @@
           <div class="border-t border-gray-200 mt-7"></div>
         </div>
       </section>
-      <section class="bg-white">
-        <div class="max-w-300 mx-auto px-4 pt-6 pb-20">
+      <section class="w-full min-w-0 bg-white">
+        <div
+          class="max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-4 sm:pt-6 pb-10 sm:pb-20"
+        >
           <h2 class="text-xs font-bold text-gray-500 mb-4">Kategori</h2>
 
           <div
-            class="grid grid-cols-5 gap-6 text-xs leading-relaxed text-gray-500"
+            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 text-[10px] sm:text-xs leading-relaxed text-gray-500"
           >
             <div>
               <h3 class="font-bold text-gray-500 mb-1">ELEKTRONIK</h3>
@@ -1770,8 +1980,12 @@
     </main>
 
     <footer class="bg-[#fafafa] text-gray-600">
-      <div class="max-w-300 mx-auto px-4 pt-10">
-        <div class="grid grid-cols-5 gap-8 text-xs">
+      <div
+        class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-6 sm:pt-10"
+      >
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-7 sm:gap-6 lg:gap-8 text-[10px] sm:text-xs"
+        >
           <div>
             <h3 class="font-bold text-black mb-4">Layanan Pelanggan</h3>
             <ul class="space-y-2">
@@ -1808,7 +2022,7 @@
           <div>
             <h3 class="font-bold text-black mb-4">Pembayaran</h3>
 
-            <div class="grid grid-cols-3 gap-2">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
                 class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
               >
@@ -1966,7 +2180,7 @@
 
             <h3 class="font-bold text-black mt-6 mb-4">Pengiriman</h3>
 
-            <div class="grid grid-cols-3 gap-2">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
                 class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
               >
@@ -2155,7 +2369,7 @@
         </div>
 
         <div
-          class="border-t border-gray-200 mt-8 py-8 flex items-center justify-between text-xs text-gray-500"
+          class="border-t border-gray-200 mt-6 sm:mt-8 py-5 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[10px] sm:text-xs text-gray-500"
         >
           <p>© Shopee 2026. Hak Cipta Dilindungi</p>
 
