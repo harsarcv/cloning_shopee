@@ -1,9 +1,29 @@
 Maganghub 1 Desember 2026
 Maiharsa Muara
 
-Main Topic : Membuat responsive tailwind
+Main Topic : Membuat responsive tailwind dan belajar fundamental javascript
 
-- box decoration break itu render decoration ke line yang berbeda
-- bedanya klo slice itu efek efeknya diterapkan ke seluruh elemen jadi satu sedangkan klo clone setiap elemen anakannya ada efeknya
-- box sizing buat ngitung ukuran total elemen
-- kalo box-border itu border nya udh termasuk total size kalo box-content itu nanti klo ada border itu dia total size nya jadi nambah
+- baca baca lagi soal dokumentasi media responsive
+- color dijadiin variable aja pake @theme
+- belajar javascript fundamental
+- Konsol adalah panel yang menampilkan pesan-pesan penting, seperti error
+- apapun yang kita tulis kedalam console log akan muncul di console terminal
+- bisa pakai 2 slash untuk membuat komentar, kalo untuk beberapa baris bisa pakai /* dan */
+- tipe data itu ada number semua nomor termasuk decimal
+- tipe data bigint untuk jangkauan number yang lebih besar
+- string itu untuk semua yang ada di keyboard
+- Boolean untuk kondisi true dan false
+- null itu untuk kosong
+- undefined untuk data yang tidak terdefinisi
+- symbol untuk spesifik data yang unik
+- ada beberapa operasi aritmatika seperti Tambah: +, Kurang: -, kali: *, bagi: /, sisa bagi: %
+- bisa pakai + juga untuk string
+- setiap tipe data punya yang Namanya property dan method
+- ada built in math untuk keperluan matematika yang kompleks
+- variable adalah wadah untuk sebuah nilai
+- variable adalah wadah value pertama javascript, gabisa diawali number dan case sensitive
+- let nilainya masih bisa diperbarui, const gabisa jadi nilai nya fiks kalo udh di deklrasiin di awal
+- bisa tambah operasi matematika untuk value di variable
+- ada increment dan decrement operator untuk mengurangi atau menambah nilai
+- bisa masukin nilai variable di dalam string menggunakan ${} dan backtick
+-
