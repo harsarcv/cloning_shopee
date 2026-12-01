@@ -5,16 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shopee Indonesia | Belanja Online Terlengkap dan Terpercaya</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #ee4d2d;
+        --color-primary-light: #ff4035;
+        --color-primary-soft: #fff5f2;
+        --color-primary-muted: #fff0ed;
+        --color-primary-pale: #fffaf8;
+
+        --color-secondary: #ff6426;
+
+        --color-surface: #ffffff;
+        --color-surface-muted: #fafafa;
+        --color-background: #f5f5f5;
+        --color-avatar: #e5e7eb;
+
+        --color-content: #222222;
+        --color-content-heading: #000000;
+        --color-content-body: #374151;
+        --color-content-secondary: #4b5563;
+        --color-content-muted: #6b7280;
+        --color-content-subtle: #9ca3af;
+        --color-content-inverse: #ffffff;
+
+        --color-border: #e5e7eb;
+        --color-border-subtle: #f3f4f6;
+        --color-border-strong: #d1d5db;
+        --color-border-card: #9ca3af;
+        --color-border-highlight: #fce5df;
+
+        --color-link: #0055aa;
+        --color-rating: #eab308;
+        --color-success: #16a34a;
+        --color-shipping: #0d9488;
+        --color-search: #ea580c;
+        --color-social-blue: #3b82f6;
+        --color-social-blue-dark: #2563eb;
+        --color-social-red: #dc2626;
+        --color-overlay: #000000;
+      }
+    </style>
   </head>
 
-  <body class="bg-gray-100">
+  <body class="bg-background">
     <header
-      class="bg-linear-to-b from-[#ff4035] to-[#ff6426] sticky top-0 z-50 w-full"
+      class="bg-linear-to-b from-primary-light to-secondary sticky top-0 z-50 w-full"
     >
       <div class="max-w-300 w-full mx-auto px-3 sm:px-4 lg:px-6">
         <nav
           aria-label="Navigasi atas"
-          class="pt-2 text-xs sm:text-sm font-thin text-white flex justify-between items-center"
+          class="pt-2 text-xs sm:text-sm font-thin text-content-inverse flex justify-between items-center"
         >
           <ul class="hidden sm:flex gap-2">
             <li><a href="#">Seller Centre</a></li>
@@ -51,11 +91,11 @@
 
           <div class="flex-1 min-w-0 flex flex-col gap-2">
             <form
-              class="flex w-full max-w-220 bg-white rounded-sm"
+              class="flex w-full max-w-220 bg-surface rounded-sm"
               role="search"
             >
               <input
-                class="flex-1 min-w-0 h-9 sm:h-10 text-gray-900 text-xs sm:text-sm pl-3 outline-none"
+                class="flex-1 min-w-0 h-9 sm:h-10 text-content text-xs sm:text-sm pl-3 outline-none"
                 type="search"
                 id="search-product"
                 name="q"
@@ -63,7 +103,7 @@
               />
 
               <button
-                class="w-10 sm:w-14 m-1 bg-orange-600 rounded-sm text-white text-xs sm:text-sm shrink-0"
+                class="w-10 sm:w-14 m-1 bg-search rounded-sm text-content-inverse text-xs sm:text-sm shrink-0"
                 type="submit"
               >
                 Cari
@@ -72,7 +112,7 @@
 
             <nav aria-label="Pencarian populer">
               <ul
-                class="hidden sm:flex gap-2 lg:gap-3 text-[9px] sm:text-xs text-white font-light overflow-hidden whitespace-nowrap"
+                class="hidden sm:flex gap-2 lg:gap-3 text-[9px] sm:text-xs text-content-inverse font-light overflow-hidden whitespace-nowrap"
               >
                 <li><a href="#">Heura Noir Blanc</a></li>
                 <li><a href="#">Memory Card Kamera SanDisk</a></li>
@@ -85,7 +125,7 @@
           </div>
 
           <a
-            class="shrink-0 text-white"
+            class="shrink-0 text-content-inverse"
             href="#"
             aria-label="Keranjang belanja"
           >
@@ -99,26 +139,26 @@
       </div>
     </header>
 
-    <main class="bg-[#f5f5f5] text-[#222]">
+    <main class="bg-background text-content">
       <div class="max-w-300 mx-auto px-3 sm:px-4 lg:px-6 py-3 sm:py-5">
         <nav
-          class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs lg:text-sm mb-3 sm:mb-5 text-gray-500"
+          class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs lg:text-sm mb-3 sm:mb-5 text-content-muted"
         >
-          <a href="post.html" class="text-[#0055AA]">Shopee</a>
+          <a href="post.html" class="text-link">Shopee</a>
           <span>›</span>
-          <a href="post.html" class="text-[#0055AA]">Pakaian Pria</a>
+          <a href="post.html" class="text-link">Pakaian Pria</a>
           <span>›</span>
-          <a href="post.html" class="text-[#0055AA]">Jaket, Mantel, & Rompi</a>
+          <a href="post.html" class="text-link">Jaket, Mantel, & Rompi</a>
           <span>›</span>
-          <a href="post.html" class="text-[#0055AA]">Jaket</a>
+          <a href="post.html" class="text-link">Jaket</a>
           <span>›</span>
-          <span class="text-gray-700"
+          <span class="text-content-body"
             >Ribsgold Jaket Everclean Jacket Pria Black Hitam</span
           >
         </nav>
 
         <section
-          class="bg-white p-3 sm:p-5 lg:p-6 grid grid-cols-1 lg:grid-cols-[minmax(300px,400px)_minmax(0,1fr)] gap-5 lg:gap-8"
+          class="bg-surface p-3 sm:p-5 lg:p-6 grid grid-cols-1 lg:grid-cols-[minmax(300px,400px)_minmax(0,1fr)] gap-5 lg:gap-8"
         >
           <div>
             <div
@@ -134,27 +174,27 @@
             <div class="grid grid-cols-5 gap-1.5 sm:gap-2 mt-2 sm:mt-3">
               <img
                 src="assets\image\detail-produk\id-11134207-81ztm-mqg3z7ikf18vfb@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border-2 border-[#ee4d2d] cursor-pointer"
+                class="w-full aspect-square object-contain border-2 border-primary cursor-pointer"
                 alt="Foto produk 1"
               />
               <img
                 src="assets\image\detail-produk\id-11134207-7rbk5-m73hhpfiin53f6@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-gray-100 cursor-pointer"
+                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
                 alt="Foto produk 2"
               />
               <img
                 src="assets\image\detail-produk\id-11134207-7rbk7-m73hhpfik1pj06@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-gray-100 cursor-pointer"
+                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
                 alt="Foto produk 3"
               />
               <img
                 src="assets\image\detail-produk\id-11134207-7rbkd-m73hhpfilg9z22@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-gray-100 cursor-pointer"
+                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
                 alt="Foto produk 4"
               />
               <img
                 src="assets\image\detail-produk\id-11134207-81ztl-mrmun0ccjqbl32.webp"
-                class="w-full aspect-square object-contain border border-gray-100 cursor-pointer"
+                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
                 alt="Foto produk 5"
               />
             </div>
@@ -167,25 +207,25 @@
 
                 <a
                   href="post.html"
-                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-blue-500 flex items-center justify-center text-white text-xs font-bold"
+                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-social-blue flex items-center justify-center text-content-inverse text-xs font-bold"
                 >
                 </a>
 
                 <a
                   href="post.html"
-                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-blue-600 flex items-center justify-center text-white text-xs font-bold"
+                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-social-blue-dark flex items-center justify-center text-content-inverse text-xs font-bold"
                 >
                 </a>
 
                 <a
                   href="post.html"
-                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-red-600 flex items-center justify-center text-white text-xs font-bold"
+                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-social-red flex items-center justify-center text-content-inverse text-xs font-bold"
                 >
                 </a>
 
                 <a
                   href="post.html"
-                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-black flex items-center justify-center text-white text-xs font-bold"
+                  class="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-overlay flex items-center justify-center text-content-inverse text-xs font-bold"
                 >
                 </a>
               </div>
@@ -198,7 +238,8 @@
 
           <div>
             <div class="flex flex-wrap items-center gap-2 mb-3">
-              <span class="bg-[#ee4d2d] text-white text-xs px-2 py-1 rounded-sm"
+              <span
+                class="bg-primary text-content-inverse text-xs px-2 py-1 rounded-sm"
                 >Star+</span
               >
               <h1
@@ -212,8 +253,7 @@
             >
               <div class="flex flex-wrap gap-x-3 sm:gap-5 gap-y-1">
                 <span
-                  ><strong>4.9 </strong
-                  ><a class="text-yellow-500">★★★★★</a></span
+                  ><strong>4.9 </strong><a class="text-rating">★★★★★</a></span
                 >
                 <span>|</span>
                 <span
@@ -223,17 +263,19 @@
                 <span>|</span>
                 <span><strong>10RB+</strong> Terjual</span>
               </div>
-              <span href="post.html" class="text-gray-500">Laporkan</span>
+              <span href="post.html" class="text-content-muted">Laporkan</span>
             </div>
 
             <div
-              class="bg-[#fafafa] p-3 sm:p-5 flex flex-wrap items-center gap-2 sm:gap-3"
+              class="bg-surface-muted p-3 sm:p-5 flex flex-wrap items-center gap-2 sm:gap-3"
             >
-              <span class="text-2xl sm:text-3xl text-[#ee4d2d] font-medium"
+              <span class="text-2xl sm:text-3xl text-primary font-medium"
                 >Rp189.900</span
               >
-              <span class="text-gray-400 line-through text-sm">Rp216.898</span>
-              <span class="bg-[#fff0ed] text-[#ee4d2d] text-xs px-2 py-1"
+              <span class="text-content-subtle line-through text-sm"
+                >Rp216.898</span
+              >
+              <span class="bg-primary-muted text-primary text-xs px-2 py-1"
                 ><strong>-12%</strong></span
               >
             </div>
@@ -242,10 +284,10 @@
               <div
                 class="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[110px_minmax(0,1fr)] gap-2 sm:gap-4 items-start"
               >
-                <span class="text-gray-500">Pengiriman</span>
+                <span class="text-content-muted">Pengiriman</span>
                 <div>
-                  <p class="text-teal-600">1 - 2 Des</p>
-                  <p class="text-gray-500 text-xs mt-2">
+                  <p class="text-shipping">1 - 2 Des</p>
+                  <p class="text-content-muted text-xs mt-2">
                     Dapatkan Voucher s/d Rp10.000 jika pesanan terlambat.
                   </p>
                 </div>
@@ -254,14 +296,14 @@
               <div
                 class="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[110px_minmax(0,1fr)] gap-2 sm:gap-4 items-start"
               >
-                <span class="text-gray-500">Jaminan Shopee</span>
+                <span class="text-content-muted">Jaminan Shopee</span>
                 <p>Bebas Pengembalian · COD-Cek Dulu · Proteksi Kerusakan</p>
               </div>
 
               <div
                 class="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[110px_minmax(0,1fr)] gap-2 sm:gap-4 items-start"
               >
-                <span class="text-gray-500">Warna</span>
+                <span class="text-content-muted">Warna</span>
 
                 <div class="flex flex-wrap gap-2">
                   <label class="cursor-pointer">
@@ -273,7 +315,7 @@
                       checked
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       Jetblack
                     </span>
@@ -287,7 +329,7 @@
                       class="peer sr-only"
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       Choco
                     </span>
@@ -301,7 +343,7 @@
                       class="peer sr-only"
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       IronGrey
                     </span>
@@ -315,7 +357,7 @@
                       class="peer sr-only"
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       LightCream
                     </span>
@@ -329,7 +371,7 @@
                       class="peer sr-only"
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       MidnightNavy
                     </span>
@@ -343,7 +385,7 @@
                       class="peer sr-only"
                     />
                     <span
-                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                      class="block border px-3 sm:px-4 py-2 sm:py-3 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                     >
                       Olive
                     </span>
@@ -354,7 +396,7 @@
               <div
                 class="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[110px_minmax(0,1fr)] gap-2 sm:gap-4 items-start"
               >
-                <span class="text-gray-500">Ukuran</span>
+                <span class="text-content-muted">Ukuran</span>
 
                 <div>
                   <div class="flex flex-wrap gap-2">
@@ -367,7 +409,7 @@
                         checked
                       />
                       <span
-                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                       >
                         M
                       </span>
@@ -381,7 +423,7 @@
                         class="peer sr-only"
                       />
                       <span
-                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                       >
                         L
                       </span>
@@ -395,7 +437,7 @@
                         class="peer sr-only"
                       />
                       <span
-                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                       >
                         XL
                       </span>
@@ -409,16 +451,17 @@
                         class="peer sr-only"
                       />
                       <span
-                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-[#ee4d2d] peer-checked:border-[#ee4d2d] peer-checked:text-[#ee4d2d]"
+                        class="flex items-center justify-center border w-12 sm:w-16 h-9 sm:h-10 text-xs sm:text-sm hover:border-primary peer-checked:border-primary peer-checked:text-primary"
                       >
                         XXL
                       </span>
                     </label>
                   </div>
 
-                  <p class="mt-3 text-gray-500">
-                    Rekomendasi Ukuran: <strong class="text-black">M</strong>
-                    <a href="#tabel-ukuran" class="text-[#0055AA] ml-2">
+                  <p class="mt-3 text-content-muted">
+                    Rekomendasi Ukuran:
+                    <strong class="text-content-heading">M</strong>
+                    <a href="#tabel-ukuran" class="text-link ml-2">
                       Tabel Ukuran ›
                     </a>
                   </p>
@@ -428,26 +471,26 @@
               <div
                 class="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[110px_minmax(0,1fr)] gap-2 sm:gap-4 items-start"
               >
-                <span class="text-gray-500">Kuantitas</span>
+                <span class="text-content-muted">Kuantitas</span>
                 <div class="flex flex-wrap items-center gap-2 sm:gap-3">
                   <div class="flex border shrink-0">
-                    <button class="px-3 py-2 text-gray-400">−</button>
+                    <button class="px-3 py-2 text-content-subtle">−</button>
                     <span class="px-5 py-2 border-x">1</span>
                     <button class="px-3 py-2">+</button>
                   </div>
-                  <span class="text-gray-500">Tersedia 11962</span>
+                  <span class="text-content-muted">Tersedia 11962</span>
                 </div>
               </div>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 mt-6 sm:mt-8">
               <button
-                class="cursor-pointer w-full sm:w-auto border border-[#ee4d2d] bg-[#fff5f2] text-[#ee4d2d] px-5 sm:px-7 py-3 sm:py-2 text-sm"
+                class="cursor-pointer w-full sm:w-auto border border-primary bg-primary-soft text-primary px-5 sm:px-7 py-3 sm:py-2 text-sm"
               >
                 Masukkan Keranjang
               </button>
               <button
-                class="cursor-pointer w-full sm:w-auto bg-[#ee4d2d] text-white px-6 sm:px-10 py-3 sm:py-2 text-sm"
+                class="cursor-pointer w-full sm:w-auto bg-primary text-content-inverse px-6 sm:px-10 py-3 sm:py-2 text-sm"
               >
                 Beli Sekarang
               </button>
@@ -456,23 +499,23 @@
         </section>
 
         <section
-          class="bg-white mt-3 sm:mt-5 p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-[minmax(280px,380px)_minmax(0,1fr)] gap-4 sm:gap-6"
+          class="bg-surface mt-3 sm:mt-5 p-4 sm:p-6 lg:p-7 grid grid-cols-1 lg:grid-cols-[minmax(280px,380px)_minmax(0,1fr)] gap-4 sm:gap-6"
         >
           <div
             class="flex flex-wrap sm:flex-nowrap items-center gap-4 lg:border-r lg:pr-4 pb-4 lg:pb-0 border-b lg:border-b-0"
           >
             <div
-              class="w-16 h-16 rounded-full contain-content bg-black text-white flex items-center justify-center text-xs"
+              class="w-16 h-16 rounded-full contain-content bg-overlay text-content-inverse flex items-center justify-center text-xs"
             >
               <img src="assets\image\detail-produk\logo-ribsgold.webp" alt="" />
             </div>
             <div>
               <h2 class="font-medium">RIBSGOLD Official Shop</h2>
-              <p class="text-xs text-green-600 mt-1">● online</p>
+              <p class="text-xs text-success mt-1">● online</p>
               <div class="flex flex-wrap gap-2 mt-3">
                 <a
                   href="post.html"
-                  class="border border-[#ee4d2d] text-[#ee4d2d] px-3 py-2 text-xs"
+                  class="border border-primary text-primary px-3 py-2 text-xs"
                   >Chat Sekarang</a
                 >
                 <a href="post.html" class="border px-3 py-2 text-xs"
@@ -486,122 +529,124 @@
             class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 py-2 sm:py-4 gap-3 sm:gap-5 text-xs sm:text-sm"
           >
             <div class="space-y-4">
-              <p class="text-gray-500 flex justify-between">
-                Penilaian <span class="text-[#ee4d2d] ml-5">672,4RB</span>
+              <p class="text-content-muted flex justify-between">
+                Penilaian <span class="text-primary ml-5">672,4RB</span>
               </p>
-              <p class="text-gray-500 flex justify-between">
-                Produk <span class="text-[#ee4d2d] ml-8">237</span>
+              <p class="text-content-muted flex justify-between">
+                Produk <span class="text-primary ml-8">237</span>
               </p>
             </div>
             <div class="space-y-4">
-              <p class="text-gray-500 flex justify-between">
-                Persentase Chat Dibalas <span class="text-[#ee4d2d]">100%</span>
+              <p class="text-content-muted flex justify-between">
+                Persentase Chat Dibalas <span class="text-primary">100%</span>
               </p>
-              <p class="text-gray-500 flex justify-between">
+              <p class="text-content-muted flex justify-between">
                 Waktu Chat Dibalas
-                <span class="text-[#ee4d2d]">hitungan menit</span>
+                <span class="text-primary">hitungan menit</span>
               </p>
             </div>
             <div class="space-y-4">
-              <p class="text-gray-500 flex justify-between">
-                Bergabung <span class="text-[#ee4d2d] ml-5">11 tahun lalu</span>
+              <p class="text-content-muted flex justify-between">
+                Bergabung <span class="text-primary ml-5">11 tahun lalu</span>
               </p>
-              <p class="text-gray-500 flex justify-between">
-                Pengikut <span class="text-[#ee4d2d] ml-5">702RB</span>
+              <p class="text-content-muted flex justify-between">
+                Pengikut <span class="text-primary ml-5">702RB</span>
               </p>
             </div>
           </div>
         </section>
 
         <section
-          class="bg-white mt-3 sm:mt-5 p-3 sm:p-5 lg:p-6 space-y-5 sm:space-y-8"
+          class="bg-surface mt-3 sm:mt-5 p-3 sm:p-5 lg:p-6 space-y-5 sm:space-y-8"
         >
           <div>
-            <h2 class="bg-[#fafafa] px-3 py-4 font-semibold text-lg">
+            <h2 class="bg-surface-muted px-3 py-4 font-semibold text-lg">
               Spesifikasi Produk
             </h2>
 
             <div
               class="grid grid-cols-1 sm:grid-cols-[140px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)] gap-y-2 sm:gap-y-5 gap-x-5 p-3 sm:p-4 text-xs sm:text-sm"
             >
-              <span class="text-gray-500">Kategori</span>
-              <p class="text-[#0055AA]">
+              <span class="text-content-muted">Kategori</span>
+              <p class="text-link">
                 Shopee › Pakaian Pria › Jaket, Mantel, & Rompi › Jaket
               </p>
 
-              <span class="text-gray-500">Stok</span>
+              <span class="text-content-muted">Stok</span>
               <p>TERSEDIA</p>
 
-              <span class="text-gray-500">Merek</span>
-              <p class="text-[#0055AA]">Ribsgold</p>
+              <span class="text-content-muted">Merek</span>
+              <p class="text-link">Ribsgold</p>
 
-              <span class="text-gray-500">Motif</span>
+              <span class="text-content-muted">Motif</span>
               <p>Polos</p>
 
-              <span class="text-gray-500">Asal Produk</span>
+              <span class="text-content-muted">Asal Produk</span>
               <p>Indonesia</p>
 
-              <span class="text-gray-500">Bahan</span>
+              <span class="text-content-muted">Bahan</span>
               <p>Polyvellon</p>
 
-              <span class="text-gray-500">Dikirim Dari</span>
+              <span class="text-content-muted">Dikirim Dari</span>
               <p>KAB. TANGERANG</p>
             </div>
           </div>
 
           <div id="tabel-ukuran">
-            <h2 class="bg-[#fafafa] px-3 py-4 font-semibold text-lg">
+            <h2 class="bg-surface-muted px-3 py-4 font-semibold text-lg">
               Tabel Ukuran
             </h2>
 
             <div class="p-4">
               <h3 class="font-medium mb-4">Panduan Ukuran</h3>
 
-              <div class="border border-gray-300 rounded-md overflow-x-auto">
+              <div
+                class="border border-border-strong rounded-md overflow-x-auto"
+              >
                 <table class="w-full min-w-140 text-xs sm:text-sm text-center">
-                  <thead class="bg-[#f5f5f5]">
+                  <thead class="bg-background">
                     <tr>
                       <th class="p-3 sm:p-5">INT</th>
                       <th class="p-3 sm:p-5">
                         Lingkar Dada
-                        <span class="block text-gray-400 font-normal"
+                        <span class="block text-content-subtle font-normal"
                           >(cm)</span
                         >
                       </th>
                       <th class="p-3 sm:p-5">
                         Panjang Atasan
-                        <span class="block text-gray-400 font-normal"
+                        <span class="block text-content-subtle font-normal"
                           >(cm)</span
                         >
                       </th>
                       <th class="p-3 sm:p-5">
                         Panjang Lengan Baju
-                        <span class="block text-gray-400 font-normal"
+                        <span class="block text-content-subtle font-normal"
                           >(cm)</span
                         >
                       </th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr class="border-y text-[#ee4d2d] font-medium">
+                    <tr class="border-y text-primary font-medium">
                       <td class="p-3 sm:p-4">M</td>
                       <td>52</td>
                       <td>68</td>
                       <td>60</td>
                     </tr>
-                    <tr class="border-t border-gray-300">
+                    <tr class="border-t border-border-strong">
                       <td class="p-4">L</td>
                       <td>55</td>
                       <td>70</td>
                       <td>61</td>
                     </tr>
-                    <tr class="border-t border-gray-300">
+                    <tr class="border-t border-border-strong">
                       <td class="p-4">XL</td>
                       <td>58</td>
                       <td>72</td>
                       <td>62</td>
                     </tr>
-                    <tr class="border-t border-gray-300">
+                    <tr class="border-t border-border-strong">
                       <td class="p-4">XXL</td>
                       <td>62</td>
                       <td>74</td>
@@ -611,14 +656,14 @@
                 </table>
               </div>
 
-              <p class="text-gray-400 text-xs mt-3">
+              <p class="text-content-subtle text-xs mt-3">
                 Rekomendasi ukuran berdasarkan info dari Pembeli dan Penjual.
               </p>
             </div>
           </div>
 
           <div>
-            <h2 class="bg-[#fafafa] px-3 py-4 font-semibold text-lg">
+            <h2 class="bg-surface-muted px-3 py-4 font-semibold text-lg">
               Deskripsi Produk
             </h2>
 
@@ -661,57 +706,57 @@
           </div>
         </section>
 
-        <section class="bg-white mt-3 sm:mt-5 p-3 sm:p-5 lg:p-6">
+        <section class="bg-surface mt-3 sm:mt-5 p-3 sm:p-5 lg:p-6">
           <h2 class="text-base sm:text-lg font-semibold mb-4 sm:mb-6">
             Penilaian Produk
           </h2>
 
           <div
-            class="bg-[#fffaf8] border border-[#fce5df] p-3 sm:p-6 flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-4 sm:gap-10"
+            class="bg-primary-pale border border-border-highlight p-3 sm:p-6 flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-4 sm:gap-10"
           >
             <div>
-              <p class="text-[#ee4d2d] text-3xl">
+              <p class="text-primary text-3xl">
                 4.9 <span class="text-lg">dari 5</span>
               </p>
-              <p class="text-yellow-500 text-xl mt-2">★★★★★</p>
+              <p class="text-rating text-xl mt-2">★★★★★</p>
             </div>
 
             <div class="flex flex-wrap gap-2 text-xs sm:text-sm">
               <button
-                class="border border-[#ee4d2d] text-[#ee4d2d] bg-white px-3 sm:px-5 py-2"
+                class="border border-primary text-primary bg-surface px-3 sm:px-5 py-2"
               >
                 Semua
               </button>
-              <button class="border bg-white px-3 sm:px-5 py-2">
+              <button class="border bg-surface px-3 sm:px-5 py-2">
                 5 Bintang (3,5RB)
               </button>
-              <button class="border bg-white px-3 sm:px-5 py-2">
+              <button class="border bg-surface px-3 sm:px-5 py-2">
                 4 Bintang (200)
               </button>
-              <button class="border bg-white px-3 sm:px-5 py-2">
+              <button class="border bg-surface px-3 sm:px-5 py-2">
                 3 Bintang (50)
               </button>
-              <button class="border bg-white px-3 sm:px-5 py-2">
+              <button class="border bg-surface px-3 sm:px-5 py-2">
                 2 Bintang (20)
               </button>
-              <button class="border bg-white px-3 sm:px-5 py-2">
+              <button class="border bg-surface px-3 sm:px-5 py-2">
                 1 Bintang (10)
               </button>
             </div>
           </div>
 
           <div class="divide-y">
-            <article class="py-4 sm:py-6 border-gray-300 border-b">
+            <article class="py-4 sm:py-6 border-border-strong border-b">
               <div class="flex gap-3 min-w-0">
                 <div
-                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center"
+                  class="w-10 h-10 rounded-full bg-avatar flex items-center justify-center"
                 >
                   U
                 </div>
                 <div>
                   <p class="text-sm">user_pembeli123</p>
-                  <p class="text-yellow-500 text-sm">★★★★★</p>
-                  <p class="text-xs text-gray-400 mt-1">
+                  <p class="text-rating text-sm">★★★★★</p>
+                  <p class="text-xs text-content-subtle mt-1">
                     Warna: Jetblack · Ukuran: M
                   </p>
                   <p class="text-xs sm:text-sm mt-3">
@@ -730,38 +775,42 @@
                       class="w-20 h-20 object-cover"
                     />
                   </div>
-                  <p class="text-xs text-gray-400 mt-3">Bermanfaat?</p>
+                  <p class="text-xs text-content-subtle mt-3">Bermanfaat?</p>
                 </div>
               </div>
             </article>
 
-            <article class="py-4 sm:py-6 border-gray-300 border-b">
+            <article class="py-4 sm:py-6 border-border-strong border-b">
               <div class="flex gap-3 min-w-0">
                 <div
-                  class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center"
+                  class="w-10 h-10 rounded-full bg-avatar flex items-center justify-center"
                 >
                   A
                 </div>
                 <div>
                   <p class="text-sm">andi_pembeli</p>
-                  <p class="text-yellow-500 text-sm">★★★★★</p>
-                  <p class="text-xs text-gray-400 mt-1">
+                  <p class="text-rating text-sm">★★★★★</p>
+                  <p class="text-xs text-content-subtle mt-1">
                     Warna: MidnightNavy · Ukuran: L
                   </p>
                   <p class="text-xs sm:text-sm mt-3">
                     Jaketnya keren, jahitan rapi dan ukurannya pas. Recommended!
                   </p>
-                  <p class="text-xs text-gray-400 mt-3">Bermanfaat?</p>
+                  <p class="text-xs text-content-subtle mt-3">Bermanfaat?</p>
                 </div>
               </div>
             </article>
           </div>
 
           <div
-            class="flex flex-wrap justify-center items-center gap-4 sm:gap-7 pt-5 text-sm sm:text-base text-gray-500"
+            class="flex flex-wrap justify-center items-center gap-4 sm:gap-7 pt-5 text-sm sm:text-base text-content-muted"
           >
             <a href="post.html">‹</a>
-            <a href="post.html" class="bg-[#ee4d2d] text-white px-4 py-2">1</a>
+            <a
+              href="post.html"
+              class="bg-primary text-content-inverse px-4 py-2"
+              >1</a
+            >
             <a href="post.html">2</a>
             <a href="post.html">3</a>
             <a href="post.html">4</a>
@@ -773,8 +822,10 @@
 
         <section class="mt-5 sm:mt-8">
           <div class="flex justify-between items-center mb-4">
-            <h2 class="font-medium text-gray-700">PRODUK LAIN DARI TOKO INI</h2>
-            <a href="post.html" class="text-[#ee4d2d] text-sm">Lihat Semua ›</a>
+            <h2 class="font-medium text-content-body">
+              PRODUK LAIN DARI TOKO INI
+            </h2>
+            <a href="post.html" class="text-primary text-sm">Lihat Semua ›</a>
           </div>
 
           <div
@@ -782,7 +833,7 @@
           >
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -791,15 +842,15 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Jaket Bomber Ribsgold Series</p>
-                <p class="text-[#ee4d2d] mt-2">Rp139.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.8</p>
+                <p class="text-primary mt-2">Rp139.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.8</p>
                 <p class="text-xs mt-2">10RB+ terjual</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -810,15 +861,15 @@
                 <p class="line-clamp-2">
                   Ribsgold Jaket Everclean Midnight Navy
                 </p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 5.0</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 5.0</p>
                 <p class="text-xs mt-2">85 terjual</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -827,15 +878,15 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Ribsgold Celana Panjang Pria</p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 5.0</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 5.0</p>
                 <p class="text-xs mt-2">217 terjual</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -844,15 +895,15 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Ribsgold Jaket Vermont Black Hitam</p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
                 <p class="text-xs mt-2">10RB+ terjual</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -861,15 +912,15 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Ribsgold Jaket Everclean Light Cream</p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
                 <p class="text-xs mt-2">465 terjual</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -880,8 +931,8 @@
                 <p class="line-clamp-2">
                   Ribsgold Jaket Everclean Choco Coklat
                 </p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
                 <p class="text-xs mt-2">783 terjual</p>
               </div>
             </a>
@@ -890,8 +941,10 @@
 
         <section class="mt-4 mb-5">
           <div class="flex justify-between items-center mb-4">
-            <h2 class="font-medium text-gray-700">MUNGKIN KAMU JUGA SUKA</h2>
-            <a href="post.html" class="text-[#ee4d2d] text-sm">Lihat Semua ›</a>
+            <h2 class="font-medium text-content-body">
+              MUNGKIN KAMU JUGA SUKA
+            </h2>
+            <a href="post.html" class="text-primary text-sm">Lihat Semua ›</a>
           </div>
 
           <div
@@ -899,7 +952,7 @@
           >
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -910,14 +963,14 @@
                 <p class="line-clamp-2 min-h-[2lh]">
                   Jaket Corduroy Pria Casual
                 </p>
-                <p class="text-[#ee4d2d] mt-2">Rp149.000</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp149.000</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -928,14 +981,14 @@
                 <p class="line-clamp-2 min-h-[2lh]">
                   Jaket Pria Series Radiance
                 </p>
-                <p class="text-[#ee4d2d] mt-2">Rp210.000</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.8</p>
+                <p class="text-primary mt-2">Rp210.000</p>
+                <p class="text-xs text-rating mt-1">★ 4.8</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -944,14 +997,14 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Jaket Outdoor Pria Premium</p>
-                <p class="text-[#ee4d2d] mt-2">Rp239.000</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp239.000</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -960,14 +1013,14 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2">Jaket Bomber Pria Premium</p>
-                <p class="text-[#ee4d2d] mt-2">Rp185.000</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.8</p>
+                <p class="text-primary mt-2">Rp185.000</p>
+                <p class="text-xs text-rating mt-1">★ 4.8</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -976,14 +1029,14 @@
               />
               <div class="p-2 text-sm">
                 <p class="line-clamp-2 min-h-[2lh]">Jaket Pria Light Cream</p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
               </div>
             </a>
 
             <a
               href="post.html"
-              class="bg-white border border-gray-400 rounded-md overflow-hidden hover:shadow-md"
+              class="bg-surface border border-border-card rounded-md overflow-hidden hover:shadow-md"
             >
               <img
                 src="assets\image\dummy rekomendasi.webp"
@@ -994,142 +1047,142 @@
                 <p class="line-clamp-2 min-h-[2lh]">
                   Jaket Everclean Choco Coklat
                 </p>
-                <p class="text-[#ee4d2d] mt-2">Rp189.900</p>
-                <p class="text-xs text-yellow-500 mt-1">★ 4.9</p>
+                <p class="text-primary mt-2">Rp189.900</p>
+                <p class="text-xs text-rating mt-1">★ 4.9</p>
               </div>
             </a>
           </div>
         </section>
         <div class="flex justify-center pb-2">
           <button
-            class="cursor-pointer w-97.5 max-w-full border mb-12 border-gray-200 bg-white py-3 text-sm text-gray-600 hover:bg-gray-50"
+            class="cursor-pointer w-97.5 max-w-full border mb-12 border-border bg-surface py-3 text-sm text-content-secondary hover:bg-surface-muted"
           >
             Lihat Lainnya
           </button>
         </div>
       </div>
 
-      <section class="border-t-4 border-[#ee4d2d] bg-white">
+      <section class="border-t-4 border-primary bg-surface">
         <div class="max-w-300 mx-auto px-3 sm:px-4 lg:px-6 py-7 sm:py-12">
-          <h3 class="font-bold text-gray-500 text-sm mb-4">
+          <h3 class="font-bold text-content-muted text-sm mb-4">
             Rekomendasi Produk Terkait
           </h3>
 
           <div
             class="grid grid-cols-[minmax(0,1fr)_76px] sm:grid-cols-[minmax(0,1fr)_100px] gap-x-2 sm:gap-x-4 gap-y-2 text-[10px] sm:text-xs"
           >
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >1. TENUE Corduroy Jungle Jacket Olive</a
             >
-            <strong class="text-black text-right">Rp489.851</strong>
+            <strong class="text-content-heading text-right">Rp489.851</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >2. Vinland Jaket Motor Pria Series Radiance</a
             >
-            <strong class="text-black text-right">Rp210.000</strong>
+            <strong class="text-content-heading text-right">Rp210.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >3. House of Smith Jaket Pria - Hangor Cream #6 - Jacket</a
             >
-            <strong class="text-black text-right">Rp239.000</strong>
+            <strong class="text-content-heading text-right">Rp239.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >4. BISA COD | Jaket AD*DS NAVY Pria Premium Bahan Tebal COD Hot
               Sale</a
             >
-            <strong class="text-black text-right">Rp56.999</strong>
+            <strong class="text-content-heading text-right">Rp56.999</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >5. Jaket Kulit Pria Keren Model Slim Fit - Jaket Motor Stylish</a
             >
-            <strong class="text-black text-right">Rp185.000</strong>
+            <strong class="text-content-heading text-right">Rp185.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >6. WEARPACK FERRARI F1 JACKET</a
             >
-            <strong class="text-black text-right">Rp315.000</strong>
+            <strong class="text-content-heading text-right">Rp315.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >7. Jaket Motor Prostreef Falcon Red</a
             >
-            <strong class="text-black text-right">Rp590.000</strong>
+            <strong class="text-content-heading text-right">Rp590.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >8. X Urband Absolute Jaket Bomber Kulit Sintetis A538</a
             >
-            <strong class="text-black text-right">Rp238.800</strong>
+            <strong class="text-content-heading text-right">Rp238.800</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >9. Los Capitanos - BRUNELLO FLIGHT JACKET / BOXY FLIGHT JACKET</a
             >
-            <strong class="text-black text-right">Rp440.000</strong>
+            <strong class="text-content-heading text-right">Rp440.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >10. KREMLIN x BOLD RIDERS Bomber Jacket Black</a
             >
-            <strong class="text-black text-right">Rp699.900</strong>
+            <strong class="text-content-heading text-right">Rp699.900</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >11. EVILSPIRIT CHEONGSAM JACKET - GUNIFER PINK</a
             >
-            <strong class="text-black text-right">Rp449.000</strong>
+            <strong class="text-content-heading text-right">Rp449.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >12. GXM Jaket Corduroy Pria Jumbo 5XL</a
             >
-            <strong class="text-black text-right">Rp74.878</strong>
+            <strong class="text-content-heading text-right">Rp74.878</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >13. VINSMOKE ORIGINS Jaket Baseball Varsity</a
             >
-            <strong class="text-black text-right">Rp73.800</strong>
+            <strong class="text-content-heading text-right">Rp73.800</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >14. Prung Gestido Jaket Outwear M65 Jacket Outdoor</a
             >
-            <strong class="text-black text-right">Rp960.000</strong>
+            <strong class="text-content-heading text-right">Rp960.000</strong>
 
-            <a href="#" class="text-gray-500 hover:text-[#ee4d2d]"
+            <a href="#" class="text-content-muted hover:text-primary"
               >15. Praedae - Ether Blue Flannel Jacket</a
             >
-            <strong class="text-black text-right">Rp580.000</strong>
+            <strong class="text-content-heading text-right">Rp580.000</strong>
           </div>
 
           <div class="mt-5 sm:mt-8">
-            <h3 class="font-bold text-gray-500 text-sm mb-4">
+            <h3 class="font-bold text-content-muted text-sm mb-4">
               Produk yang Mungkin Kamu Suka
             </h3>
 
-            <p class="text-xs text-gray-500 leading-relaxed">
-              <a href="#" class="hover:text-[#ee4d2d]">Loro Piana navy</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Celana Ukuran 29 Bb</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Baju Squad Game</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Jersey psim</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Pakaian Bebas</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Celana Taka</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Ukuran Celana 27 M</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Pertamina Wearpack</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Rukasi Kaos</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Uma Pancing</a> |
-              <a href="#" class="hover:text-[#ee4d2d]"
-                >Sandal Jepit Orang Lain</a
-              >
-              | <a href="#" class="hover:text-[#ee4d2d]">Canal</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Loro Piana</a> |
-              <a href="#" class="hover:text-[#ee4d2d]">Adidas Black</a>
+            <p class="text-xs text-content-muted leading-relaxed">
+              <a href="#" class="hover:text-primary">Loro Piana navy</a> |
+              <a href="#" class="hover:text-primary">Celana Ukuran 29 Bb</a> |
+              <a href="#" class="hover:text-primary">Baju Squad Game</a> |
+              <a href="#" class="hover:text-primary">Jersey psim</a> |
+              <a href="#" class="hover:text-primary">Pakaian Bebas</a> |
+              <a href="#" class="hover:text-primary">Celana Taka</a> |
+              <a href="#" class="hover:text-primary">Ukuran Celana 27 M</a> |
+              <a href="#" class="hover:text-primary">Pertamina Wearpack</a> |
+              <a href="#" class="hover:text-primary">Rukasi Kaos</a> |
+              <a href="#" class="hover:text-primary">Uma Pancing</a> |
+              <a href="#" class="hover:text-primary">Sandal Jepit Orang Lain</a>
+              | <a href="#" class="hover:text-primary">Canal</a> |
+              <a href="#" class="hover:text-primary">Loro Piana</a> |
+              <a href="#" class="hover:text-primary">Adidas Black</a>
             </p>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="bg-[#fafafa] text-gray-600">
+    <footer class="bg-surface-muted text-content-secondary">
       <div class="max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-6 sm:pt-10">
         <div
           class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-7 sm:gap-6 lg:gap-8 text-[10px] sm:text-xs"
         >
           <div>
-            <h3 class="font-bold text-black mb-4">Layanan Pelanggan</h3>
+            <h3 class="font-bold text-content-heading mb-4">
+              Layanan Pelanggan
+            </h3>
             <ul class="space-y-2">
               <li><a href="#">Bantuan</a></li>
               <li><a href="#">Metode Pembayaran</a></li>
@@ -1146,7 +1199,7 @@
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Jelajahi Shopee</h3>
+            <h3 class="font-bold text-content-heading mb-4">Jelajahi Shopee</h3>
             <ul class="space-y-2">
               <li><a href="#">Tentang Kami</a></li>
               <li><a href="#">Karir</a></li>
@@ -1162,11 +1215,11 @@
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Pembayaran</h3>
+            <h3 class="font-bold text-content-heading mb-4">Pembayaran</h3>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (1).webp"
@@ -1175,7 +1228,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (2).webp"
@@ -1184,7 +1237,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (3).webp"
@@ -1193,7 +1246,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (4).webp"
@@ -1202,7 +1255,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (5).webp"
@@ -1211,7 +1264,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (6).webp"
@@ -1220,7 +1273,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (7).webp"
@@ -1229,7 +1282,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (8).webp"
@@ -1238,7 +1291,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (9).webp"
@@ -1247,7 +1300,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (10).webp"
@@ -1256,7 +1309,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (11).webp"
@@ -1265,7 +1318,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (12).webp"
@@ -1274,7 +1327,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (1).png"
@@ -1283,7 +1336,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (13).webp"
@@ -1292,7 +1345,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (14).webp"
@@ -1301,7 +1354,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (15).webp"
@@ -1310,7 +1363,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (16).webp"
@@ -1320,11 +1373,11 @@
               </div>
             </div>
 
-            <h3 class="font-bold text-black mt-6 mb-4">Pengiriman</h3>
+            <h3 class="font-bold text-content-heading mt-6 mb-4">Pengiriman</h3>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (1).webp"
@@ -1333,7 +1386,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (2).webp"
@@ -1342,7 +1395,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (3).webp"
@@ -1351,7 +1404,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (4).webp"
@@ -1360,7 +1413,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (5).webp"
@@ -1369,7 +1422,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (6).webp"
@@ -1378,7 +1431,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (7).webp"
@@ -1387,7 +1440,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (8).webp"
@@ -1396,7 +1449,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (9).webp"
@@ -1405,7 +1458,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (10).webp"
@@ -1414,7 +1467,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (11).webp"
@@ -1423,7 +1476,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (12).webp"
@@ -1432,7 +1485,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (13).webp"
@@ -1444,7 +1497,7 @@
           </div>
 
           <div class="ml-4">
-            <h3 class="font-bold text-black mb-4">Ikuti Kami</h3>
+            <h3 class="font-bold text-content-heading mb-4">Ikuti Kami</h3>
             <ul class="space-y-3">
               <li><a href="#">Facebook</a></li>
               <li><a href="#">Instagram</a></li>
@@ -1453,20 +1506,22 @@
               <li><a href="#">Kampus Shopee</a></li>
             </ul>
 
-            <h3 class="font-bold text-black mt-5 mb-4">Keamanan</h3>
+            <h3 class="font-bold text-content-heading mt-5 mb-4">Keamanan</h3>
             <div
-              class="w-28 h-16 bg-white border border-gray-200 rounded-sm flex items-center justify-center"
+              class="w-28 h-16 bg-surface border border-border rounded-sm flex items-center justify-center"
             >
               <img src="assets\image\id-11134258-7rasi-m1mj559k2yly05.webp" />
             </div>
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Download Aplikasi Shopee</h3>
+            <h3 class="font-bold text-content-heading mb-4">
+              Download Aplikasi Shopee
+            </h3>
 
             <div class="flex gap-3">
               <div
-                class="w-20 h-20 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="w-20 h-20 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets\image\bed0af4663f887db16a7047185478dcf@resize_w80_nl.png"
@@ -1477,7 +1532,7 @@
 
               <div class="flex flex-col gap-2">
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (1).webp"
@@ -1487,7 +1542,7 @@
                 </div>
 
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (2).webp"
@@ -1497,7 +1552,7 @@
                 </div>
 
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (3).webp"
@@ -1511,7 +1566,7 @@
         </div>
 
         <div
-          class="border-t border-gray-200 mt-6 sm:mt-8 py-5 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[10px] sm:text-xs text-gray-500"
+          class="border-t border-border mt-6 sm:mt-8 py-5 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[10px] sm:text-xs text-content-muted"
         >
           <p>© Shopee 2026. Hak Cipta Dilindungi</p>
 

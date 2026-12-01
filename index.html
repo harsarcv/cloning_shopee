@@ -5,16 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shopee Indonesia | Belanja Online Terlengkap dan Terpercaya</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #ee4d2d;
+        --color-primary-hover: #ff4d2d;
+        --color-primary-light: #ff4b35;
+        --color-primary-soft: #ffbda9;
+        --color-secondary: #ff4035;
+        --color-secondary-light: #ff6426;
+
+        --color-surface: #ffffff;
+        --color-surface-muted: #fafafa;
+        --color-surface-subtle: #f9fafb;
+        --color-background: #f5f5f5;
+        --color-overlay: #000000;
+
+        --color-content: #222222;
+        --color-content-muted: #6b7280;
+        --color-content-subtle: #9ca3af;
+        --color-content-inverse: #ffffff;
+        --color-content-secondary: #4b5563;
+        --color-content-body: #374151;
+        --color-content-strong: #1f2937;
+        --color-content-heading: #111827;
+
+        --color-border-subtle: #f3f4f6;
+        --color-border: #e5e7eb;
+        --color-border-strong: #d1d5db;
+
+        --color-danger: #ef4444;
+        --color-danger-dark: #dc2626;
+      }
+    </style>
   </head>
 
-  <body class="w-full max-w-full min-w-0 overflow-x-clip bg-gray-100">
+  <body class="w-full max-w-full min-w-0 overflow-x-clip bg-background">
     <header
-      class="bg-linear-to-b from-[#ff4035] to-[#ff6426] sticky top-0 z-50 w-full"
+      class="bg-linear-to-b from-secondary to-secondary-light sticky top-0 z-50 w-full"
     >
       <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
         <nav
           aria-label="Navigasi atas"
-          class="hidden sm:flex pt-2 text-xs lg:text-sm font-thin text-white justify-between items-center"
+          class="hidden sm:flex pt-2 text-xs lg:text-sm font-thin text-content-inverse justify-between items-center"
         >
           <ul class="hidden sm:flex gap-2">
             <li><a href="#">Seller Centre</a></li>
@@ -51,11 +84,11 @@
 
           <div class="flex-1 min-w-0 flex flex-col gap-1 sm:gap-2">
             <form
-              class="flex w-full max-w-220 bg-white rounded-sm min-w-0"
+              class="flex w-full max-w-220 bg-surface rounded-sm min-w-0"
               role="search"
             >
               <input
-                class="flex-1 min-w-0 h-9 sm:h-10 text-gray-900 text-xs sm:text-sm pl-3 outline-none"
+                class="flex-1 min-w-0 h-9 sm:h-10 text-content-heading text-xs sm:text-sm pl-3 outline-none"
                 type="search"
                 id="search-product"
                 name="q"
@@ -63,7 +96,7 @@
               />
 
               <button
-                class="w-10 sm:w-14 m-1 bg-orange-600 rounded-sm text-white text-xs sm:text-sm shrink-0"
+                class="w-10 sm:w-14 m-1 bg-primary-hover rounded-sm text-content-inverse text-xs sm:text-sm shrink-0"
                 type="submit"
               >
                 Cari
@@ -72,7 +105,7 @@
 
             <nav aria-label="Pencarian populer">
               <ul
-                class="hidden sm:flex gap-2 lg:gap-3 text-[9px] sm:text-xs text-white font-light overflow-hidden whitespace-nowrap"
+                class="hidden sm:flex gap-2 lg:gap-3 text-[9px] sm:text-xs text-content-inverse font-light overflow-hidden whitespace-nowrap"
               >
                 <li><a href="#">Heura Noir Blanc</a></li>
                 <li><a href="#">Memory Card Kamera SanDisk</a></li>
@@ -85,7 +118,7 @@
           </div>
 
           <a
-            class="shrink-0 text-white"
+            class="shrink-0 text-content-inverse"
             href="#"
             aria-label="Keranjang belanja"
           >
@@ -103,7 +136,7 @@
       id="main-content"
       class="block w-full max-w-full min-w-0 overflow-x-clip"
     >
-      <section class="w-full min-w-0 bg-white border-b border-gray-200">
+      <section class="w-full min-w-0 bg-surface border-b border-border">
         <div
           class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-3 sm:pt-7"
         >
@@ -148,7 +181,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-9 h-9 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-9 h-9 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -166,7 +199,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -184,7 +217,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -202,7 +235,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -220,7 +253,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -238,7 +271,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -256,7 +289,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -274,7 +307,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -292,7 +325,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -310,7 +343,7 @@
                   class="flex flex-col items-center gap-2 text-center"
                 >
                   <div
-                    class="w-10 h-10 sm:w-11 sm:h-11 border border-gray-200 rounded-xl flex items-center justify-center"
+                    class="w-10 h-10 sm:w-11 sm:h-11 border border-border rounded-xl flex items-center justify-center"
                   >
                     <img
                       class="object-contain"
@@ -326,23 +359,23 @@
         </div>
       </section>
 
-      <section class="w-full min-w-0 bg-gray-100">
+      <section class="w-full min-w-0 bg-background">
         <div
           class="w-full min-w-0 max-w-300 mt-3 sm:mt-6 mx-auto px-3 sm:px-4 lg:px-6"
         >
           <section
-            class="w-full min-w-0 bg-white"
+            class="w-full min-w-0 bg-surface"
             aria-labelledby="category-heading"
           >
             <h2
-              class="text-base font-semibold text-gray-500 py-4 pl-5 border-b border-gray-200"
+              class="text-base font-semibold text-content-muted py-4 pl-5 border-b border-border"
               id="category-heading"
             >
               KATEGORI
             </h2>
 
             <ul
-              class="grid grid-cols-4 sm:grid-cols-5 lg:grid-cols-10 divide-x divide-y divide-gray-100 text-[11px] sm:text-xs lg:text-sm"
+              class="grid grid-cols-4 sm:grid-cols-5 lg:grid-cols-10 divide-x divide-y divide-neutral-100 text-[11px] sm:text-xs lg:text-sm"
             >
               <li>
                 <a
@@ -628,35 +661,38 @@
         </div>
       </section>
 
-      <section class="w-full min-w-0 bg-gray-100">
+      <section class="w-full min-w-0 bg-background">
         <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
           <section
-            class="mt-3 sm:mt-6 bg-white p-3 sm:p-4"
+            class="mt-3 sm:mt-6 bg-surface p-3 sm:p-4"
             aria-labelledby="flash-sale-heading"
           >
             <header class="flex items-center justify-between mb-5">
               <div class="flex items-center gap-3">
                 <h2
                   id="flash-sale-heading"
-                  class="text-base sm:text-xl font-bold italic text-[#ff4b35]"
+                  class="text-base sm:text-xl font-bold italic text-primary-light"
                 >
                   <strong>FLASH</strong> SALE
                 </h2>
 
                 <div class="flex items-center gap-1 text-xs font-bold">
-                  <span class="bg-black text-white px-1 py-1 rounded-sm"
+                  <span
+                    class="bg-overlay text-content-inverse px-1 py-1 rounded-sm"
                     >02</span
                   >
-                  <span class="bg-black text-white px-1 py-1 rounded-sm"
+                  <span
+                    class="bg-overlay text-content-inverse px-1 py-1 rounded-sm"
                     >10</span
                   >
-                  <span class="bg-black text-white px-1 py-1 rounded-sm"
+                  <span
+                    class="bg-overlay text-content-inverse px-1 py-1 rounded-sm"
                     >11</span
                   >
                 </div>
               </div>
 
-              <a href="#" class="text-sm text-[#ff4b35]">
+              <a href="#" class="text-sm text-primary-light">
                 Lihat Semua <span>›</span>
               </a>
             </header>
@@ -674,7 +710,7 @@
                         alt="Parfum pria"
                       />
                       <span
-                        class="absolute top-1 left-0 bg-red-600 text-white text-xs px-1"
+                        class="absolute top-1 left-0 bg-danger-dark text-content-inverse text-xs px-1"
                       >
                         Mall | <strong>ORI</strong>
                       </span>
@@ -682,14 +718,14 @@
 
                     <h3 class="sr-only">Parfum Pria Eau de Parfum</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp97.300
                     </p>
                   </a>
 
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     STOK TERBATAS
                   </p>
@@ -706,7 +742,7 @@
                         alt="Produk elektronik"
                       />
                       <span
-                        class="absolute top-1 left-0 bg-red-600 text-white text-xs px-1"
+                        class="absolute top-1 left-0 bg-danger-dark text-content-inverse text-xs px-1"
                       >
                         Mall | <strong>ORI</strong>
                       </span>
@@ -714,14 +750,14 @@
 
                     <h3 class="sr-only">Headset Bluetooth</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp45.000
                     </p>
                   </a>
 
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     TERJUAL 80%
                   </p>
@@ -738,7 +774,7 @@
                         alt="Produk perawatan wajah"
                       />
                       <span
-                        class="absolute top-1 left-0 bg-red-600 text-white text-xs px-1"
+                        class="absolute top-1 left-0 bg-danger-dark text-content-inverse text-xs px-1"
                       >
                         Mall | <strong>ORI</strong>
                       </span>
@@ -746,14 +782,14 @@
 
                     <h3 class="sr-only">Facial Wash</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp25.000
                     </p>
                   </a>
 
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     STOK TERBATAS
                   </p>
@@ -770,13 +806,13 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp159.800
                     </p>
                   </a>
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     STOK TERBATAS
                   </p>
@@ -793,13 +829,13 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp1.600.000
                     </p>
                   </a>
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     STOK TERBATAS
                   </p>
@@ -816,13 +852,13 @@
                     />
                     <h3 class="sr-only">Produk Flash Sale</h3>
                     <p
-                      class="text-center text-sm sm:text-lg text-[#ff4b35] font-semibold mt-2 sm:mt-3"
+                      class="text-center text-sm sm:text-lg text-primary-light font-semibold mt-2 sm:mt-3"
                     >
                       Rp677.500
                     </p>
                   </a>
                   <p
-                    class="mt-2 rounded-full bg-[#ffbda9] text-white text-xs font-bold text-center"
+                    class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center"
                   >
                     STOK TERBATAS
                   </p>
@@ -833,23 +869,23 @@
         </div>
       </section>
 
-      <section class="w-full min-w-0 bg-gray-100">
+      <section class="w-full min-w-0 bg-background">
         <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
           <section
-            class="w-full min-w-0 mt-6 bg-white"
+            class="w-full min-w-0 mt-6 bg-surface"
             aria-labelledby="best-selling-heading"
           >
             <header
-              class="flex items-center justify-between px-5 py-4 border-b border-gray-100"
+              class="flex items-center justify-between px-5 py-4 border-b border-border-subtle"
             >
               <h2
                 id="best-selling-heading"
-                class="text-base font-semibold uppercase text-[#ee4d2d]"
+                class="text-base font-semibold uppercase text-primary"
               >
                 Produk Terlaris
               </h2>
 
-              <a href="#" class="text-xs sm:text-sm text-[#ee4d2d]">
+              <a href="#" class="text-xs sm:text-sm text-primary">
                 Lihat Semua <span>›</span>
               </a>
             </header>
@@ -868,20 +904,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 451RB+
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       Hijab Paris Premium
                     </h3>
@@ -900,20 +936,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 470
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       Gitar Listrik
                     </h3>
@@ -932,20 +968,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 47RB+
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       Parfum Scarlett
                     </h3>
@@ -964,20 +1000,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 440RB+
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       Lip Cream
                     </h3>
@@ -996,20 +1032,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 32RB+
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       Mouse Wireless
                     </h3>
@@ -1028,20 +1064,20 @@
                       />
 
                       <span
-                        class="absolute top-0 left-0 bg-linear-to-b from-[#ff4035] to-[#ff6426] text-white text-xs font-bold px-2 py-2"
+                        class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2"
                       >
                         TOP
                       </span>
 
                       <p
-                        class="absolute bottom-0 left-0 w-full bg-black/30 text-white text-xs font-semibold text-center py-1"
+                        class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1"
                       >
                         Penjualan / Bulan 31RB+
                       </p>
                     </div>
 
                     <h3
-                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-gray-600"
+                      class="mt-2 sm:mt-5 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary"
                     >
                       The Ordinary Skincare
                     </h3>
@@ -1053,27 +1089,27 @@
         </div>
       </section>
 
-      <section class="w-full min-w-0 bg-gray-100">
+      <section class="w-full min-w-0 bg-background">
         <div class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6">
           <section
-            class="mt-6 bg-white"
+            class="mt-6 bg-surface"
             aria-labelledby="recommendation-heading"
           >
-            <header class="border-b-4 border-[#ee4d2d] py-4 text-center">
+            <header class="border-b-4 border-primary py-4 text-center">
               <h2
                 id="recommendation-heading"
-                class="text-lg font-normal uppercase text-[#ee4d2d]"
+                class="text-lg font-normal uppercase text-primary"
               >
                 Rekomendasi
               </h2>
             </header>
 
             <ul
-              class="grid bg-gray-100 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3 p-1 sm:p-2"
+              class="grid bg-background grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3 p-1 sm:p-2"
             >
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1083,25 +1119,25 @@
                         alt="Sepatu olahraga pria"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-9%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Sepatu Olahraga Pria Diadora Original
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp199.900
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp199.900</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           229 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KAB. PEMALANG
                       </p>
                     </div>
@@ -1111,7 +1147,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1121,25 +1157,25 @@
                         alt="Gitar listrik hitam"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-9%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Bass Elektrik Merk Ibanez Warna Hitam
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp545.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp545.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           3RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KOTA JAKARTA BARAT
                       </p>
                     </div>
@@ -1149,7 +1185,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1159,25 +1195,27 @@
                         alt="Kaos oversized"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-66%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Kaos Oversize Unisex Premium
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp98.600
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp98.600</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           39 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KAB. BOGOR</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KAB. BOGOR
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1185,7 +1223,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1195,25 +1233,27 @@
                         alt="Sepeda motor"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-5%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Yamaha NMAX Neo S Matte Blue
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                        <p class="text-xs sm:text-sm text-primary">
                           Rp35.455.000
                         </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           11 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KOTA JAKARTA SELATAN
                       </p>
                     </div>
@@ -1223,7 +1263,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1233,25 +1273,25 @@
                         alt="Charger baterai"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-7%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         KingMa Battery Compatible Original
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp363.899
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp363.899</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           439 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KOTA JAKARTA BARAT
                       </p>
                     </div>
@@ -1261,7 +1301,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1271,25 +1311,27 @@
                         alt="Tas selempang pria"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-57%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Tas Selempang Pria Nylon Premium
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp47.397
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp47.397</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           10RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KAB. BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KAB. BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1297,7 +1339,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1307,25 +1349,27 @@
                         alt="Parfum pria"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-1%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Heura Signature Forget Me Not
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp108.801
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp108.801</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           10RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KAB. BEKASI</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KAB. BEKASI
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1333,7 +1377,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1343,25 +1387,25 @@
                         alt="Mouse wireless gaming"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-61%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Robot M206 Mouse Wireless 2.4GHz
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp58.499
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp58.499</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           10RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KAB. TANGERANG
                       </p>
                     </div>
@@ -1371,7 +1415,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1381,25 +1425,25 @@
                         alt="Celana jeans wanita"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-48%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Celana Jeans Wanita Unisex Wisker
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp78.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp78.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           9RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KAB. PEKALONGAN
                       </p>
                     </div>
@@ -1409,7 +1453,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1419,25 +1463,27 @@
                         alt="Face wash Himalaya"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-67%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Himalaya Purifying Neem Face Wash
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp16.454
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp16.454</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           2RB+ terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1445,7 +1491,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1455,25 +1501,27 @@
                         alt="Logam mulia Antam"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-7%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Logam Mulia Antam 3 Gram
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
+                        <p class="text-xs sm:text-sm text-primary">
                           Rp9.599.460
                         </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           300 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">
+                      <p class="text-[10px] text-content-subtle mt-1">
                         KOTA JAKARTA UTARA
                       </p>
                     </div>
@@ -1483,7 +1531,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1493,25 +1541,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1519,7 +1569,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1529,25 +1579,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1555,7 +1607,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1565,25 +1617,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1591,7 +1645,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1601,25 +1655,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1627,7 +1683,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1637,25 +1693,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1663,7 +1721,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1673,25 +1731,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1699,7 +1759,7 @@
 
               <li>
                 <article
-                  class="border border-gray-200 rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-gray-300"
+                  class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong"
                 >
                   <a href="post.html" class="block">
                     <div class="relative">
@@ -1709,25 +1769,27 @@
                         alt="Beras premium"
                       />
                       <span
-                        class="absolute top-1 right-0 bg-[#ee4d2d] text-white text-xs px-1"
+                        class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1"
                         >-3%</span
                       >
                     </div>
-                    <div class="p-2 bg-white">
-                      <h3 class="text-xs sm:text-sm text-gray-800 line-clamp-2">
+                    <div class="p-2 bg-surface">
+                      <h3
+                        class="text-xs sm:text-sm text-content-strong line-clamp-2"
+                      >
                         Beras Premium Setra Ramos 5 Kg
                       </h3>
                       <div
                         class="flex flex-wrap items-center justify-between gap-1 mt-2 sm:mt-3"
                       >
-                        <p class="text-xs sm:text-sm text-[#ee4d2d]">
-                          Rp485.000
-                        </p>
-                        <p class="text-[10px] sm:text-xs text-gray-700">
+                        <p class="text-xs sm:text-sm text-primary">Rp485.000</p>
+                        <p class="text-[10px] sm:text-xs text-content-body">
                           455 terjual
                         </p>
                       </div>
-                      <p class="text-[10px] text-gray-400 mt-1">KOTA BANDUNG</p>
+                      <p class="text-[10px] text-content-subtle mt-1">
+                        KOTA BANDUNG
+                      </p>
                     </div>
                   </a>
                 </article>
@@ -1738,18 +1800,18 @@
 
         <div class="flex justify-center py-6">
           <button
-            class="cursor-pointer w-97.5 max-w-full border mb-12 border-gray-200 bg-white py-3 text-sm text-gray-600 hover:bg-gray-50"
+            class="cursor-pointer w-97.5 max-w-full border mb-12 border-border bg-surface py-3 text-sm text-content-secondary hover:bg-surface-subtle"
           >
             Lihat Lainnya
           </button>
         </div>
       </section>
-      <section class="w-full min-w-0 bg-white border-t-4 border-[#ee4d2d]">
+      <section class="w-full min-w-0 bg-surface border-t-4 border-primary">
         <div
           class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 py-6 sm:py-8"
         >
-          <div class="text-xs text-gray-500 leading-relaxed">
-            <h2 class="text-sm font-semibold text-gray-600 mb-3">
+          <div class="text-xs text-content-muted leading-relaxed">
+            <h2 class="text-sm font-semibold text-content-secondary mb-3">
               Shopee Indonesia - Jual Beli Online
             </h2>
 
@@ -1764,7 +1826,7 @@
               Shopee dan mulai belanja sekarang!
             </p>
 
-            <h3 class="text-sm font-semibold text-gray-600 mb-3">
+            <h3 class="text-sm font-semibold text-content-secondary mb-3">
               Belanja Online Terpercaya di Shopee
             </h3>
 
@@ -1834,33 +1896,33 @@
 
             <a
               href="#"
-              class="inline-flex items-center gap-2 text-[#ee4d2d] text-xs font-medium"
+              class="inline-flex items-center gap-2 text-primary text-xs font-medium"
             >
               Lebih Lanjut
               <span class="text-xl leading-none">›</span>
             </a>
           </div>
 
-          <div class="border-t border-gray-200 mt-7"></div>
+          <div class="border-t border-border mt-7"></div>
         </div>
       </section>
-      <section class="w-full min-w-0 bg-white">
+      <section class="w-full min-w-0 bg-surface">
         <div
           class="max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-4 sm:pt-6 pb-10 sm:pb-20"
         >
-          <h2 class="text-xs font-bold text-gray-500 mb-4">Kategori</h2>
+          <h2 class="text-xs font-bold text-content-muted mb-4">Kategori</h2>
 
           <div
-            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 text-[10px] sm:text-xs leading-relaxed text-gray-500"
+            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 text-[10px] sm:text-xs leading-relaxed text-content-muted"
           >
             <div>
-              <h3 class="font-bold text-gray-500 mb-1">ELEKTRONIK</h3>
+              <h3 class="font-bold text-content-muted mb-1">ELEKTRONIK</h3>
               <p>
                 Konsol Game | Aksesoris Konsol | Alat Casting | Mesin Jahit |
                 Peralatan Rumah Tangga | Telepon | Mesin Cuci | TV
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
                 PERLENGKAPAN RUMAH
               </h3>
               <p>
@@ -1868,43 +1930,51 @@
                 Dapur | Furniture | Perlengkapan Rumah Lainnya
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">TAS PRIA</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">TAS PRIA</h3>
               <p>Tas Selempang | Tas Laptop | Tas Kerja | Tas Pria Lainnya</p>
             </div>
 
             <div>
-              <h3 class="font-bold text-gray-500 mb-1">MAKANAN & MINUMAN</h3>
+              <h3 class="font-bold text-content-muted mb-1">
+                MAKANAN & MINUMAN
+              </h3>
               <p>
                 Makanan Ringan | Bahan Pokok | Menu Sarapan | Minuman | Susu |
                 Makanan Segar
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">PAKAIAN PRIA</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
+                PAKAIAN PRIA
+              </h3>
               <p>
                 Kemeja | Hoodie | Sweater | Celana Panjang | Jaket | Jeans |
                 Pakaian Pria Lainnya
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
                 FASHION BAYI & ANAK
               </h3>
               <p>Pakaian Bayi | Sepatu Bayi | Pakaian Anak | Tas Anak</p>
             </div>
 
             <div>
-              <h3 class="font-bold text-gray-500 mb-1">KOMPUTER & AKSESORIS</h3>
+              <h3 class="font-bold text-content-muted mb-1">
+                KOMPUTER & AKSESORIS
+              </h3>
               <p>
                 Komponen Komputer | Laptop | Penyimpanan Data | Printer |
                 Aksesoris Desktop | Keyboard | Mouse | Audio
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">PAKAIAN WANITA</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
+                PAKAIAN WANITA
+              </h3>
               <p>
                 Pakaian Tradisional | Kostum | Kain | Batik | Denim | Celana
                 Panjang | Legging | Dress | Rok | Pakaian Wanita Lainnya
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
                 AKSESORIS FASHION
               </h3>
               <p>
@@ -1913,7 +1983,7 @@
             </div>
 
             <div>
-              <h3 class="font-bold text-gray-500 mb-1">
+              <h3 class="font-bold text-content-muted mb-1">
                 PERAWATAN & KECANTIKAN
               </h3>
               <p>
@@ -1921,10 +1991,12 @@
                 Perawatan Wajah | Parfum | Kosmetik | Makeup
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">SEPATU PRIA</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
+                SEPATU PRIA
+              </h3>
               <p>Sneakers | Kasual | Sandal | Boots | Sepatu Formal</p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">IBU & BAYI</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">IBU & BAYI</h3>
               <p>
                 Perlengkapan Bayi | Peralatan Makan | Perawatan Bayi | Kebutuhan
                 Ibu
@@ -1932,7 +2004,7 @@
             </div>
 
             <div>
-              <h3 class="font-bold text-gray-500 mb-1">
+              <h3 class="font-bold text-content-muted mb-1">
                 HANDPHONE & AKSESORIS
               </h3>
               <p>
@@ -1940,16 +2012,18 @@
                 Kabel | Charger | Powerbank
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">FASHION MUSLIM</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">
+                FASHION MUSLIM
+              </h3>
               <p>
                 Hijab | Aksesoris Muslim | Pakaian Muslim Wanita | Pakaian
                 Muslim Pria
               </p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">JAM TANGAN</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">JAM TANGAN</h3>
               <p>Jam Tangan Wanita | Jam Tangan Pria | Aksesoris Jam Tangan</p>
 
-              <h3 class="font-bold text-gray-500 mt-3 mb-1">OTOMOTIF</h3>
+              <h3 class="font-bold text-content-muted mt-3 mb-1">OTOMOTIF</h3>
               <p>Mobil | Aksesoris Motor | Suku Cadang | Peralatan Kendaraan</p>
             </div>
           </div>
@@ -1958,11 +2032,11 @@
 
       <div class="fixed bottom-0 right-2.5 z-100">
         <button
-          class="relative flex items-center gap-2 bg-[#ff4d2d] text-white px-5 py-3 rounded-sm shadow-lg"
+          class="relative flex items-center gap-2 bg-primary-hover text-content-inverse px-5 py-3 rounded-sm shadow-lg"
           type="button"
         >
           <span
-            class="absolute -top-2 -right-1 bg-red-500 text-white text-[10px] font-bold w-6 h-6 rounded-full flex items-center justify-center border-2 border-white"
+            class="absolute -top-2 -right-1 bg-danger text-content-inverse text-[10px] font-bold w-6 h-6 rounded-full flex items-center justify-center border-2 border-surface"
           >
             43
           </span>
@@ -1979,7 +2053,7 @@
       </div>
     </main>
 
-    <footer class="bg-[#fafafa] text-gray-600">
+    <footer class="bg-surface-muted text-content-secondary">
       <div
         class="w-full min-w-0 max-w-300 mx-auto px-3 sm:px-4 lg:px-6 pt-6 sm:pt-10"
       >
@@ -1987,7 +2061,7 @@
           class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-7 sm:gap-6 lg:gap-8 text-[10px] sm:text-xs"
         >
           <div>
-            <h3 class="font-bold text-black mb-4">Layanan Pelanggan</h3>
+            <h3 class="font-bold text-content mb-4">Layanan Pelanggan</h3>
             <ul class="space-y-2">
               <li><a href="#">Bantuan</a></li>
               <li><a href="#">Metode Pembayaran</a></li>
@@ -2004,7 +2078,7 @@
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Jelajahi Shopee</h3>
+            <h3 class="font-bold text-content mb-4">Jelajahi Shopee</h3>
             <ul class="space-y-2">
               <li><a href="#">Tentang Kami</a></li>
               <li><a href="#">Karir</a></li>
@@ -2020,11 +2094,11 @@
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Pembayaran</h3>
+            <h3 class="font-bold text-content mb-4">Pembayaran</h3>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (1).webp"
@@ -2033,7 +2107,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (2).webp"
@@ -2042,7 +2116,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (3).webp"
@@ -2051,7 +2125,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (4).webp"
@@ -2060,7 +2134,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (5).webp"
@@ -2069,7 +2143,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (6).webp"
@@ -2078,7 +2152,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (7).webp"
@@ -2087,7 +2161,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (8).webp"
@@ -2096,7 +2170,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (9).webp"
@@ -2105,7 +2179,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (10).webp"
@@ -2114,7 +2188,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (11).webp"
@@ -2123,7 +2197,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (12).webp"
@@ -2132,7 +2206,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (1).png"
@@ -2141,7 +2215,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (13).webp"
@@ -2150,7 +2224,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (14).webp"
@@ -2159,7 +2233,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (15).webp"
@@ -2168,7 +2242,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pembayaran/pembayaran (16).webp"
@@ -2178,11 +2252,11 @@
               </div>
             </div>
 
-            <h3 class="font-bold text-black mt-6 mb-4">Pengiriman</h3>
+            <h3 class="font-bold text-content mt-6 mb-4">Pengiriman</h3>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (1).webp"
@@ -2191,7 +2265,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (2).webp"
@@ -2200,7 +2274,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (3).webp"
@@ -2209,7 +2283,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (4).webp"
@@ -2218,7 +2292,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (5).webp"
@@ -2227,7 +2301,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (6).webp"
@@ -2236,7 +2310,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (7).webp"
@@ -2245,7 +2319,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (8).webp"
@@ -2254,7 +2328,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (9).webp"
@@ -2263,7 +2337,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (10).webp"
@@ -2272,7 +2346,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (11).webp"
@@ -2281,7 +2355,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (12).webp"
@@ -2290,7 +2364,7 @@
                 />
               </div>
               <div
-                class="h-8 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="h-8 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets/image/pengiriman/pengiriman (13).webp"
@@ -2302,7 +2376,7 @@
           </div>
 
           <div class="ml-4">
-            <h3 class="font-bold text-black mb-4">Ikuti Kami</h3>
+            <h3 class="font-bold text-content mb-4">Ikuti Kami</h3>
             <ul class="space-y-3">
               <li><a href="#">Facebook</a></li>
               <li><a href="#">Instagram</a></li>
@@ -2311,20 +2385,22 @@
               <li><a href="#">Kampus Shopee</a></li>
             </ul>
 
-            <h3 class="font-bold text-black mt-5 mb-4">Keamanan</h3>
+            <h3 class="font-bold text-content mt-5 mb-4">Keamanan</h3>
             <div
-              class="w-28 h-16 bg-white border border-gray-200 rounded-sm flex items-center justify-center"
+              class="w-28 h-16 bg-surface border border-border rounded-sm flex items-center justify-center"
             >
               <img src="assets\image\id-11134258-7rasi-m1mj559k2yly05.webp" />
             </div>
           </div>
 
           <div>
-            <h3 class="font-bold text-black mb-4">Download Aplikasi Shopee</h3>
+            <h3 class="font-bold text-content mb-4">
+              Download Aplikasi Shopee
+            </h3>
 
             <div class="flex gap-3">
               <div
-                class="w-20 h-20 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                class="w-20 h-20 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
               >
                 <img
                   src="assets\image\bed0af4663f887db16a7047185478dcf@resize_w80_nl.png"
@@ -2335,7 +2411,7 @@
 
               <div class="flex flex-col gap-2">
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (1).webp"
@@ -2345,7 +2421,7 @@
                 </div>
 
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (2).webp"
@@ -2355,7 +2431,7 @@
                 </div>
 
                 <div
-                  class="w-20 h-7 bg-white border border-gray-200 rounded-sm flex items-center justify-center p-1"
+                  class="w-20 h-7 bg-surface border border-border rounded-sm flex items-center justify-center p-1"
                 >
                   <img
                     src="assets\image\aplikasi\aplikasi (3).webp"
@@ -2369,7 +2445,7 @@
         </div>
 
         <div
-          class="border-t border-gray-200 mt-6 sm:mt-8 py-5 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[10px] sm:text-xs text-gray-500"
+          class="border-t border-border mt-6 sm:mt-8 py-5 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[10px] sm:text-xs text-content-muted"
         >
           <p>© Shopee 2026. Hak Cipta Dilindungi</p>
 
