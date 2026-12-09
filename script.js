@@ -1,0 +1,208 @@
+const productForm = document.getElementById("productForm");
+const productImages = document.getElementById("productImages");
+const productImagePreview = document.getElementById("productImagePreview");
+const productTableBody = document.getElementById("productTableBody");
+const submitProductButton = document.getElementById("submitProductButton");
+
+let products = JSON.parse(localStorage.getItem("products")) || [];
+let editProductId = null;
+
+//
+
+const cartCount = document.getElementById("cartCount");
+
+if (cartCount) {
+  const products = JSON.parse(localStorage.getItem("products")) || [];
+
+  cartCount.textContent = products.length;
+}
+
+productImages.addEventListener("change", function () {
+  productImagePreview.innerHTML = "";
+
+  if (productImages.value === "") {
+    return;
+  }
+
+  const img = document.createElement("img");
+
+  img.src = productImages.value;
+  img.className = "w-24 h-24 object-cover rounded border";
+
+  productImagePreview.appendChild(img);
+});
+
+//
+
+productForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const product = {
+    id: editProductId || Date.now(),
+    name: document.getElementById("productName").value,
+    category: document.getElementById("productCategory").value,
+    price: Number(document.getElementById("productPrice").value),
+    originalPrice:
+      Number(document.getElementById("productOriginalPrice").value) || 0,
+    sold: Number(document.getElementById("productSold").value) || 0,
+    description: document.getElementById("productDescription").value,
+    images: [productImages.value],
+    variants: [
+      {
+        color: document.querySelector(".variant-color").value,
+        size: document.querySelector(".variant-size").value,
+        stock: Number(document.querySelector(".variant-stock").value),
+      },
+    ],
+  };
+
+  if (editProductId === null) {
+    products.push(product);
+    alert("Produk berhasil ditambahkan!");
+  } else {
+    const index = products.findIndex(function (item) {
+      return item.id === editProductId;
+    });
+
+    products[index] = product;
+    alert("Produk berhasil diperbarui!");
+  }
+
+  localStorage.setItem("products", JSON.stringify(products));
+
+  showProducts();
+  resetForm();
+});
+
+//
+
+function showProducts() {
+  productTableBody.innerHTML = "";
+
+  products.forEach(function (product, index) {
+    const row = document.createElement("tr");
+
+    row.innerHTML = `
+      <td class="p-3 text-center border">${index + 1}</td>
+
+      <td class="p-3 border">
+        <img
+          src="${product.images[0]}"
+          alt="${product.name}"
+          class="w-16 h-16 object-cover rounded border mx-auto"
+        >
+      </td>
+
+      <td class="p-3 text-center border">${product.name}</td>
+      <td class="p-3 text-center border">${product.category}</td>
+
+      <td class="p-3 text-center border">
+        Rp${product.price.toLocaleString("id-ID")}
+      </td>
+
+      <td class="p-3 text-center border">
+        ${product.variants[0].color} / ${product.variants[0].size}
+      </td>
+
+      <td class="p-3 text-center border">${product.sold}</td>
+
+      <td class="p-3 text-center border">
+        <button
+          class="border rounded px-2 py-1 mr-1"
+          onclick="editProduct(${product.id})"
+        >
+          Edit
+        </button>
+
+        <button
+          class="border rounded px-2 py-1"
+          onclick="deleteProduct(${product.id})"
+        >
+          Hapus
+        </button>
+      </td>
+    `;
+
+    productTableBody.appendChild(row);
+  });
+}
+
+//
+
+function deleteProduct(id) {
+  const confirmDelete = confirm("Yakin ingin menghapus produk ini?");
+
+  if (confirmDelete) {
+    products = products.filter(function (product) {
+      return product.id !== id;
+    });
+
+    localStorage.setItem("products", JSON.stringify(products));
+
+    showProducts();
+
+    if (editProductId === id) {
+      resetForm();
+    }
+
+    alert("Produk berhasil dihapus!");
+  }
+}
+
+//
+
+function editProduct(id) {
+  const product = products.find(function (item) {
+    return item.id === id;
+  });
+
+  if (!product) {
+    return;
+  }
+
+  editProductId = id;
+
+  document.getElementById("productName").value = product.name;
+  document.getElementById("productCategory").value = product.category;
+  document.getElementById("productPrice").value = product.price;
+  document.getElementById("productOriginalPrice").value = product.originalPrice;
+  document.getElementById("productSold").value = product.sold;
+  document.getElementById("productDescription").value = product.description;
+
+  document.querySelector(".variant-color").value = product.variants[0].color;
+  document.querySelector(".variant-size").value = product.variants[0].size;
+  document.querySelector(".variant-stock").value = product.variants[0].stock;
+
+  productImages.value = product.images[0];
+
+  productImagePreview.innerHTML = "";
+
+  const img = document.createElement("img");
+
+  img.src = product.images[0];
+  img.className = "w-24 h-24 object-cover rounded border";
+
+  productImagePreview.appendChild(img);
+
+  submitProductButton.textContent = "Simpan Perubahan";
+
+  productForm.scrollIntoView({
+    behavior: "smooth",
+  });
+}
+
+//
+
+function resetForm() {
+  productForm.reset();
+
+  productImagePreview.innerHTML = "";
+
+  editProductId = null;
+
+  submitProductButton.textContent = "Simpan Produk";
+}
+
+showProducts();
+
+//

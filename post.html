@@ -124,17 +124,25 @@
             </nav>
           </div>
 
-          <a
-            class="shrink-0 text-content-inverse"
-            href="#"
-            aria-label="Keranjang belanja"
-          >
-            <img
-              class="w-5 sm:w-6 sm:ml-2 lg:ml-4 lg:mr-10 sm:mr-0 pb-1 sm:pb-2 invert"
-              src="assets/icons/shopping-cart.svg"
-              alt=""
-            />
-          </a>
+          <div>
+            <a
+              class="relative shrink-0 text-content-inverse"
+              href="admin.html"
+              aria-label="Keranjang belanja"
+            >
+              <img
+                class="w-5 sm:w-6 sm:ml-2 lg:ml-4 lg:mr-10 sm:mr-0 pb-1 sm:pb-2 invert"
+                src="assets/icons/shopping-cart.svg"
+                alt=""
+              />
+
+              <span
+                id="cartCount"
+                class="absolute -top-2 inset-x-0 mx-auto flex h-5 w-fit min-w-5 items-center justify-center rounded-full bg-white px-1 text-xs font-bold text-secondary"
+              >
+              </span>
+            </a>
+          </div>
         </div>
       </div>
     </header>
@@ -1582,5 +1590,6 @@
         </div>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
