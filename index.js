@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   const recommendationList = document.getElementById("recommendationList");
+  const bestSellingList = document.getElementById("bestSellingList");
   const selectFolderButton = document.getElementById("selectHomeImageFolder");
 
   if (!recommendationList) return;
@@ -10,7 +11,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   try {
     const storedProducts = JSON.parse(localStorage.getItem("products") || "[]");
-
     products = Array.isArray(storedProducts) ? storedProducts : [];
   } catch (error) {
     console.error("Gagal membaca data produk:", error);
@@ -48,6 +48,15 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  function getProductImage(product) {
+    const imageName = Array.isArray(product.images) ? product.images[0] : "";
+    const imageUrl = imageUrls.get(imageName);
+
+    return imageUrl
+      ? `<img class="w-full aspect-square object-cover" src="${imageUrl}" alt="${escapeHtml(product.name)}" />`
+      : `<div class="w-full aspect-square bg-surface-subtle flex items-center justify-center text-xs text-content-muted">Foto produk</div>`;
+  }
+
   function renderRecommendations() {
     const activeProducts = products.filter(function (product) {
       return product.status === "active";
@@ -73,28 +82,13 @@ document.addEventListener("DOMContentLoaded", function () {
           ? Math.round((1 - price / originalPrice) * 100)
           : 0;
 
-      const imageName = Array.isArray(product.images) ? product.images[0] : "";
-
-      const imageUrl = imageUrls.get(imageName);
-
-      const imageHtml = imageUrl
-        ? `<img
-            class="w-full aspect-square object-cover"
-            src="${imageUrl}"
-            alt="${escapeHtml(product.name)}"
-          />`
-        : `<div class="w-full aspect-square bg-surface-subtle flex items-center justify-center text-xs text-content-muted">
-            Foto produk
-          </div>`;
-
       const item = document.createElement("li");
 
       item.innerHTML = `
         <article class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong">
           <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
             <div class="relative">
-              ${imageHtml}
-
+              ${getProductImage(product)}
               ${
                 discount > 0
                   ? `<span class="absolute top-1 right-0 bg-primary text-content-inverse text-xs px-1">-${discount}%</span>`
@@ -126,6 +120,129 @@ document.addEventListener("DOMContentLoaded", function () {
       `;
 
       recommendationList.appendChild(item);
+    });
+  }
+
+  function renderFlashSale() {
+    const flashSaleList = document.getElementById("flashSaleList");
+
+    if (!flashSaleList) return;
+
+    const flashSaleProducts = products.filter(function (product) {
+      return product.status === "active" && product.isFlashSale === true;
+    });
+
+    flashSaleList.innerHTML = "";
+
+    if (flashSaleProducts.length === 0) {
+      flashSaleList.innerHTML = `
+      <li class="col-span-full py-10 text-center text-sm text-content-muted">
+        Belum ada produk Flash Sale.
+      </li>
+    `;
+      return;
+    }
+
+    flashSaleProducts.forEach(function (product) {
+      const originalPrice = Number(product.originalPrice || 0);
+      const price = Number(product.price || 0);
+
+      const discount =
+        originalPrice > price && originalPrice > 0
+          ? Math.round((1 - price / originalPrice) * 100)
+          : 0;
+
+      const item = document.createElement("li");
+
+      item.innerHTML = `
+      <article>
+        <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
+          <div class="relative">
+            ${getProductImage(product)}
+
+            ${
+              discount > 0
+                ? `<span class="absolute top-1 left-0 bg-danger-dark text-content-inverse text-xs px-1">${discount}% OFF</span>`
+                : ""
+            }
+          </div>
+
+          <h3 class="sr-only">${escapeHtml(product.name)}</h3>
+
+          <p class="text-center text-sm sm:text-lg text-primary font-semibold mt-2 sm:mt-3">
+            ${formatPrice(product.price)}
+          </p>
+
+          ${
+            originalPrice > price && originalPrice > 0
+              ? `<p class="text-center text-xs text-content-subtle line-through">${formatPrice(originalPrice)}</p>`
+              : ""
+          }
+        </a>
+
+        <p class="mt-2 rounded-full bg-primary-soft text-content-inverse text-xs font-bold text-center">
+          ${formatCount(product.sold)} TERJUAL
+        </p>
+      </article>
+    `;
+
+      flashSaleList.appendChild(item);
+    });
+  }
+
+  function renderBestSelling() {
+    if (!bestSellingList) return;
+
+    const bestSellingProducts = products
+      .filter(function (product) {
+        return product.status === "active";
+      })
+      .sort(function (a, b) {
+        return Number(b.sold || 0) - Number(a.sold || 0);
+      })
+      .slice(0, 6);
+
+    bestSellingList.innerHTML = "";
+
+    if (bestSellingProducts.length === 0) {
+      bestSellingList.innerHTML = `
+        <li class="col-span-full py-10 text-center text-sm text-content-muted">
+          Belum ada produk terlaris.
+        </li>
+      `;
+      return;
+    }
+
+    bestSellingProducts.forEach(function (product, index) {
+      const item = document.createElement("li");
+
+      item.innerHTML = `
+        <article class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong">
+          <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
+            <div class="relative">
+              ${getProductImage(product)}
+
+              <span class="absolute top-0 left-0 bg-linear-to-b from-secondary to-secondary-light text-content-inverse text-xs font-bold px-2 py-2">
+                TOP ${index + 1}
+              </span>
+
+              <p class="absolute bottom-0 left-0 w-full bg-overlay/30 text-content-inverse text-xs font-semibold text-center py-1">
+                ${formatCount(product.sold)} terjual
+              </p>
+            </div>
+
+            <h3 class="mt-2 sm:mt-5 p-2 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary line-clamp-2">
+              ${escapeHtml(product.name)}
+            </h3>
+
+            <p class="px-2 pb-2 text-xs sm:text-sm text-primary font-semibold">
+              ${formatPrice(product.price)}
+            </p>
+          </a>
+        </article>
+      `;
+
+      bestSellingList.appendChild(item);
     });
   }
 
@@ -164,6 +281,8 @@ document.addEventListener("DOMContentLoaded", function () {
       }
 
       renderRecommendations();
+      renderBestSelling();
+      renderFlashSale();
     } catch (error) {
       if (error.name !== "AbortError") {
         console.error("Gagal memuat foto:", error);
@@ -177,4 +296,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   renderRecommendations();
+  renderBestSelling();
+  renderFlashSale();
 });
