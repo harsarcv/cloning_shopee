@@ -160,8 +160,9 @@
           <span>›</span>
           <a href="post.html" class="text-link">Jaket</a>
           <span>›</span>
-          <span class="text-content-body"
+          <span class="text-content-body" id="breadcrumbProductName"
             >Ribsgold Jaket Everclean Jacket Pria Black Hitam</span
+          >
           >
         </nav>
 
@@ -173,39 +174,16 @@
               class="w-full aspect-square sm:aspect-4/3 lg:aspect-square max-h-115 flex justify-center items-center"
             >
               <img
-                src="assets\image\detail-produk\id-11134207-7rbk0-m73hhpfimuufc9@resize_w450_nl.webp"
-                alt="Ribsgold Jaket Everclean"
+                id="mainProductImage"
+                alt="Foto produk"
                 class="w-full h-full max-w-full object-contain"
               />
             </div>
 
-            <div class="grid grid-cols-5 gap-1.5 sm:gap-2 mt-2 sm:mt-3">
-              <img
-                src="assets\image\detail-produk\id-11134207-81ztm-mqg3z7ikf18vfb@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border-2 border-primary cursor-pointer"
-                alt="Foto produk 1"
-              />
-              <img
-                src="assets\image\detail-produk\id-11134207-7rbk5-m73hhpfiin53f6@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
-                alt="Foto produk 2"
-              />
-              <img
-                src="assets\image\detail-produk\id-11134207-7rbk7-m73hhpfik1pj06@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
-                alt="Foto produk 3"
-              />
-              <img
-                src="assets\image\detail-produk\id-11134207-7rbkd-m73hhpfilg9z22@resize_w450_nl.webp"
-                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
-                alt="Foto produk 4"
-              />
-              <img
-                src="assets\image\detail-produk\id-11134207-81ztl-mrmun0ccjqbl32.webp"
-                class="w-full aspect-square object-contain border border-border-subtle cursor-pointer"
-                alt="Foto produk 5"
-              />
-            </div>
+            <div
+              id="productThumbnails"
+              class="grid grid-cols-5 gap-1.5 sm:gap-2 mt-2 sm:mt-3"
+            ></div>
 
             <div
               class="flex flex-wrap items-center justify-between gap-3 mt-4 sm:mt-7 text-xs sm:text-sm lg:text-base"
@@ -251,6 +229,7 @@
                 >Star+</span
               >
               <h1
+                id="detailProductName"
                 class="text-base sm:text-lg lg:text-xl font-medium leading-snug"
               >
                 Ribsgold Jaket Everclean Jacket Pria Black Hitam
@@ -261,15 +240,18 @@
             >
               <div class="flex flex-wrap gap-x-3 sm:gap-5 gap-y-1">
                 <span
-                  ><strong>4.9 </strong><a class="text-rating">★★★★★</a></span
+                  ><strong id="detailProductRating">4.9</strong>
+                  <a class="text-rating">★★★★★</a></span
                 >
                 <span>|</span>
                 <span
-                  ><a href="post.html"><strong>3,8RB</strong></a>
+                  ><a href="post.html"
+                    ><strong id="detailReviewCount">3,8RB</strong></a
+                  >
                   Penilaian</span
                 >
                 <span>|</span>
-                <span><strong>10RB+</strong> Terjual</span>
+                <span><strong id="detailSold">10RB+</strong> Terjual</span>
               </div>
               <span href="post.html" class="text-content-muted">Laporkan</span>
             </div>
@@ -277,14 +259,18 @@
             <div
               class="bg-surface-muted p-3 sm:p-5 flex flex-wrap items-center gap-2 sm:gap-3"
             >
-              <span class="text-2xl sm:text-3xl text-primary font-medium"
+              <span
+                id="detailProductPrice"
+                class="text-2xl sm:text-3xl text-primary font-medium"
                 >Rp189.900</span
               >
-              <span class="text-content-subtle line-through text-sm"
+              <span
+                id="detailOriginalPrice"
+                class="text-content-subtle line-through text-sm"
                 >Rp216.898</span
               >
               <span class="bg-primary-muted text-primary text-xs px-2 py-1"
-                ><strong>-12%</strong></span
+                ><strong id="detailDiscount">-12%</strong></span
               >
             </div>
 
@@ -313,7 +299,7 @@
               >
                 <span class="text-content-muted">Warna</span>
 
-                <div class="flex flex-wrap gap-2">
+                <div id="productColorOptions" class="flex flex-wrap gap-2">
                   <label class="cursor-pointer">
                     <input
                       type="radio"
@@ -407,7 +393,7 @@
                 <span class="text-content-muted">Ukuran</span>
 
                 <div>
-                  <div class="flex flex-wrap gap-2">
+                  <div id="productSizeOptions" class="flex flex-wrap gap-2">
                     <label class="cursor-pointer">
                       <input
                         type="radio"
@@ -482,11 +468,30 @@
                 <span class="text-content-muted">Kuantitas</span>
                 <div class="flex flex-wrap items-center gap-2 sm:gap-3">
                   <div class="flex border shrink-0">
-                    <button class="px-3 py-2 text-content-subtle">−</button>
-                    <span class="px-5 py-2 border-x">1</span>
-                    <button class="px-3 py-2">+</button>
+                    <button
+                      type="button"
+                      id="decreaseQuantity"
+                      class="px-3 py-2 text-content-subtle"
+                    >
+                      −
+                    </button>
+
+                    <span id="detailQuantity" class="px-5 py-2 border-x"
+                      >1</span
+                    >
+
+                    <button
+                      type="button"
+                      id="increaseQuantity"
+                      class="px-3 py-2"
+                    >
+                      +
+                    </button>
                   </div>
-                  <span class="text-content-muted">Tersedia 11962</span>
+
+                  <span id="detailStock" class="text-content-muted">
+                    Tersedia 0
+                  </span>
                 </div>
               </div>
             </div>
@@ -518,7 +523,9 @@
               <img src="assets\image\detail-produk\logo-ribsgold.webp" alt="" />
             </div>
             <div>
-              <h2 class="font-medium">RIBSGOLD Official Shop</h2>
+              <h2 id="detailStoreName" class="font-medium">
+                RIBSGOLD Official Shop
+              </h2>
               <p class="text-xs text-success mt-1">● online</p>
               <div class="flex flex-wrap gap-2 mt-3">
                 <a
@@ -534,6 +541,7 @@
           </div>
 
           <div
+            id="detailStoreStats"
             class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 py-2 sm:py-4 gap-3 sm:gap-5 text-xs sm:text-sm"
           >
             <div class="space-y-4">
@@ -576,27 +584,27 @@
               class="grid grid-cols-1 sm:grid-cols-[140px_minmax(0,1fr)] lg:grid-cols-[180px_minmax(0,1fr)] gap-y-2 sm:gap-y-5 gap-x-5 p-3 sm:p-4 text-xs sm:text-sm"
             >
               <span class="text-content-muted">Kategori</span>
-              <p class="text-link">
+              <p id="detailCategory" class="text-link">
                 Shopee › Pakaian Pria › Jaket, Mantel, & Rompi › Jaket
               </p>
 
               <span class="text-content-muted">Stok</span>
-              <p>TERSEDIA</p>
+              <p id="detailAvailability">TERSEDIA</p>
 
               <span class="text-content-muted">Merek</span>
-              <p class="text-link">Ribsgold</p>
+              <p id="detailBrand" class="text-link">Ribsgold</p>
 
               <span class="text-content-muted">Motif</span>
-              <p>Polos</p>
+              <p id="detailPattern">Polos</p>
 
               <span class="text-content-muted">Asal Produk</span>
-              <p>Indonesia</p>
+              <p id="detailOrigin">Indonesia</p>
 
               <span class="text-content-muted">Bahan</span>
-              <p>Polyvellon</p>
+              <p id="detailMaterial">Polyvellon</p>
 
               <span class="text-content-muted">Dikirim Dari</span>
-              <p>KAB. TANGERANG</p>
+              <p id="detailShippedFrom">KAB. TANGERANG</p>
             </div>
           </div>
 
@@ -675,7 +683,7 @@
               Deskripsi Produk
             </h2>
 
-            <div class="p-4 text-sm leading-7 space-y-5">
+            <div id="detailDescription" class="p-4 text-sm leading-7 space-y-5">
               <p>Jaket Everclean</p>
 
               <p>
@@ -1591,5 +1599,6 @@
       </div>
     </footer>
     <script src="script.js"></script>
+    <script src="detail.js"></script>
   </body>
 </html>
