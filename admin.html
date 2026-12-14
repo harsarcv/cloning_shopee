@@ -1,12 +1,10 @@
 <!doctype html>
-<!doctype html>
 <html lang="id" class="w-full max-w-full overflow-x-clip">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Admin Shopee</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
     <style type="text/tailwindcss">
       @theme {
         --color-primary: #ee4d2d;
@@ -15,13 +13,10 @@
         --color-primary-soft: #ffbda9;
         --color-secondary: #ff4035;
         --color-secondary-light: #ff6426;
-
         --color-surface: #ffffff;
         --color-surface-muted: #fafafa;
         --color-surface-subtle: #f9fafb;
         --color-background: #f5f5f5;
-        --color-overlay: #000000;
-
         --color-content: #222222;
         --color-content-muted: #6b7280;
         --color-content-subtle: #9ca3af;
@@ -30,174 +25,472 @@
         --color-content-body: #374151;
         --color-content-strong: #1f2937;
         --color-content-heading: #111827;
-
         --color-border-subtle: #f3f4f6;
         --color-border: #e5e7eb;
         --color-border-strong: #d1d5db;
-
         --color-danger: #ef4444;
         --color-danger-dark: #dc2626;
       }
     </style>
   </head>
-  <body class="bg-content-muted p-6">
-    <main class="bg-background max-w-7xl mx-auto border-2 rounded-xl">
-      <header class="flex justify-between mx-5 border-b mb-4 py-4">
-        <h1 class="text-2xl font-bold">Admin - Shopee</h1>
-        <button class="text-2xl font-bold">
-          <a href="index.html">X</a>
-        </button>
+  <body class="min-h-screen bg-content p-4 sm:p-6">
+    <main
+      class="mx-auto max-w-7xl overflow-hidden rounded-xl border-2 bg-background"
+    >
+      <header class="mb-6 flex items-center justify-between border-b px-5 py-4">
+        <h1 class="text-xl font-bold sm:text-2xl">Admin - Shopee</h1>
+        <a
+          href="index.html"
+          class="text-2xl font-bold"
+          aria-label="Kembali ke halaman utama"
+          >×</a
+        >
       </header>
-      <section class="color-primary px-5 rounded-lg mb-6">
-        <h2 class="text-lg font-semibold mb-4">Tambah Produk</h2>
 
-        <form id="productForm" class="grid grid-cols-3 md:grid-cols-2 gap-4">
-          <div>
-            <label class="block mb-1">Nama Produk</label>
-            <input
-              type="text"
-              id="productName"
-              class="w-full border rounded p-2"
-              placeholder="Contoh: Smartphone, Baju, dll."
-              required
-            />
-          </div>
-
-          <div>
-            <label class="block mb-1">Kategori</label>
-            <input
-              type="text"
-              id="productCategory"
-              class="w-full border rounded p-2"
-              placeholder="Contoh: Elektronik, Fashion, dll."
-              required
-            />
-          </div>
-
-          <div>
-            <label class="block mb-1">Harga</label>
-            <input
-              type="number"
-              id="productPrice"
-              class="w-full border rounded p-2"
-              min="0"
-              placeholder="Contoh: 100000"
-              required
-            />
-          </div>
-
-          <div>
-            <label class="block mb-1">Harga Sebelum Diskon</label>
-            <input
-              type="number"
-              id="productOriginalPrice"
-              class="w-full border rounded p-2"
-              min="0"
-              placeholder="Contoh: 120000"
-            />
-          </div>
-
-          <div>
-            <label class="block mb-1">Jumlah Terjual</label>
-            <input
-              type="number"
-              id="productSold"
-              class="w-full border rounded p-2"
-              min="0"
-              value="0"
-            />
-          </div>
-
-          <div class="md:col-span-2">
-            <label class="block mb-1">Deskripsi Produk</label>
-            <textarea
-              id="productDescription"
-              class="w-full border rounded p-2"
-              rows="4"
-              placeholder="Deskripsikan produk Anda di sini..."
-              required
-            ></textarea>
-          </div>
-
-          <div class="md:col-span-2">
-            <select
-              id="productImages"
-              class="w-full border rounded p-2"
-              required
+      <section class="mb-6 px-4 sm:px-6">
+        <h2 class="mb-4 text-lg font-semibold">Tambah Produk</h2>
+        <form id="productForm" class="space-y-6">
+          <section
+            aria-labelledby="detail-product-heading"
+            class="rounded-lg border bg-white p-4 sm:p-5"
+          >
+            <h2
+              id="detail-product-heading"
+              class="mb-5 text-base font-semibold"
             >
-              <option value="">Pilih Foto Produk</option>
-              <option value="assets\image\produk\images (1).jpg">
-                Jaket 1
-              </option>
-              <option value="assets\image\produk\images (2).jpg">
-                Jaket 2
-              </option>
-              <option value="assets\image\produk\images (3).jpg">
-                Jaket 3
-              </option>
-              <option value="assets\image\produk\images (4).jpg">
-                Jaket 4
-              </option>
-              <option value="assets\image\produk\images (5).jpg">
-                Jaket 5
-              </option>
-              <option value="assets\image\produk\images (6).jpg">
-                Jaket 6
-              </option>
-              <option value="assets\image\produk\images.jpg">Jaket 7</option>
-            </select>
-
-            <div
-              id="productImagePreview"
-              class="flex flex-wrap gap-3 mt-3"
-            ></div>
-          </div>
-
-          <div class="md:col-span-2">
-            <h2 class="text-lg font-semibold mb-4">Variasi Produk</h2>
-
-            <div
-              id="variantContainer"
-              class="grid grid-cols-1 md:grid-cols-3 gap-4"
-            >
-              <div>
-                <label class="block mb-1">Warna</label>
+              1. Detail Produk
+            </h2>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div class="sm:col-span-2 lg:col-span-3">
+                <label for="productName" class="mb-1 block text-sm font-medium"
+                  >Nama Produk</label
+                >
                 <input
+                  id="productName"
                   type="text"
-                  class="variant-color w-full border rounded p-2"
-                  placeholder="Contoh: Jetblack"
+                  class="w-full rounded border p-2"
+                  placeholder="Contoh: Jaket Casual Pria"
                   required
                 />
               </div>
-
               <div>
-                <label class="block mb-1">Ukuran</label>
+                <label
+                  for="productRating"
+                  class="mb-1 block text-sm font-medium"
+                  >Rating</label
+                >
                 <input
-                  type="text"
-                  class="variant-size w-full border rounded p-2"
-                  placeholder="Contoh: M, L, XL"
-                  required
-                />
-              </div>
-
-              <div>
-                <label class="block mb-1">Stok</label>
-                <input
+                  id="productRating"
                   type="number"
-                  class="variant-stock w-full border rounded p-2"
-                  placeholder="Jumlah stok"
                   min="0"
+                  max="5"
+                  step="0.1"
+                  class="w-full rounded border p-2"
+                  placeholder="Contoh: 4.9"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productReviewCount"
+                  class="mb-1 block text-sm font-medium"
+                  >Penilaian (rb)</label
+                >
+                <input
+                  id="productReviewCount"
+                  type="number"
+                  min="0"
+                  step="0.1"
+                  class="w-full rounded border p-2"
+                  placeholder="Contoh: 1.2"
+                  required
+                />
+              </div>
+              <div>
+                <label for="productSold" class="mb-1 block text-sm font-medium"
+                  >Terjual (rb)</label
+                >
+                <input
+                  id="productSold"
+                  type="number"
+                  min="0"
+                  step="0.1"
+                  class="w-full rounded border p-2"
+                  value="0"
+                  required
+                />
+              </div>
+              <div>
+                <label for="productPrice" class="mb-1 block text-sm font-medium"
+                  >Harga</label
+                >
+                <input
+                  id="productPrice"
+                  type="number"
+                  min="0"
+                  class="w-full rounded border p-2"
+                  placeholder="150000"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productOriginalPrice"
+                  class="mb-1 block text-sm font-medium"
+                  >Harga Sebelum Diskon</label
+                >
+                <input
+                  id="productOriginalPrice"
+                  type="number"
+                  min="0"
+                  class="w-full rounded border p-2"
+                  placeholder="200000"
+                />
+              </div>
+            </div>
+            <section aria-labelledby="variant-heading" class="mt-5 pt-4">
+              <h3 id="variant-heading" class="mb-3 text-sm font-semibold">
+                Variasi Produk
+              </h3>
+              <div id="variantContainer" class="space-y-3">
+                <div
+                  class="variant-row grid grid-cols-1 gap-3 rounded-lg bg-background p-3 sm:grid-cols-3"
+                >
+                  <div>
+                    <label for="variantColor" class="mb-1 block text-sm"
+                      >Warna</label
+                    >
+                    <input
+                      id="variantColor"
+                      type="text"
+                      class="variant-color w-full rounded border p-2"
+                      placeholder="Contoh: Hitam"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label for="variantSize" class="mb-1 block text-sm"
+                      >Ukuran</label
+                    >
+                    <input
+                      id="variantSize"
+                      type="text"
+                      class="variant-size w-full rounded border p-2"
+                      placeholder="Contoh: M"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label for="variantStock" class="mb-1 block text-sm"
+                      >Kuantitas / Stok</label
+                    >
+                    <input
+                      id="variantStock"
+                      type="number"
+                      class="variant-stock w-full rounded border p-2"
+                      min="0"
+                      placeholder="Contoh: 20"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+          </section>
+
+          <section
+            aria-labelledby="store-heading"
+            class="rounded-lg border bg-white p-4 sm:p-5"
+          >
+            <h2 id="store-heading" class="mb-5 text-base font-semibold">
+              2. Informasi Toko
+            </h2>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
+                <label for="storeName" class="mb-1 block text-sm font-medium"
+                  >Nama Toko</label
+                ><input
+                  id="storeName"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Fashion Store"
+                  required
+                />
+              </div>
+              <div>
+                <label for="storeStatus" class="mb-1 block text-sm font-medium"
+                  >Status</label
+                ><select
+                  id="storeStatus"
+                  class="w-full rounded border p-2"
+                  required
+                >
+                  <option value="">Pilih status</option>
+                  <option value="online">Online</option>
+                  <option value="offline">Offline</option>
+                </select>
+              </div>
+              <div>
+                <label for="storeRating" class="mb-1 block text-sm font-medium"
+                  >Penilaian Toko</label
+                ><input
+                  id="storeRating"
+                  type="number"
+                  min="0"
+                  max="5"
+                  step="0.1"
+                  class="w-full rounded border p-2"
+                  placeholder="4.8"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="storeProductCount"
+                  class="mb-1 block text-sm font-medium"
+                  >Produk</label
+                ><input
+                  id="storeProductCount"
+                  type="number"
+                  min="0"
+                  class="w-full rounded border p-2"
+                  placeholder="120"
+                  required
+                />
+              </div>
+              <div>
+                <label for="storeJoined" class="mb-1 block text-sm font-medium"
+                  >Bergabung</label
+                ><input
+                  id="storeJoined"
+                  type="date"
+                  class="w-full rounded border p-2"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="storeFollowers"
+                  class="mb-1 block text-sm font-medium"
+                  >Pengikut</label
+                ><input
+                  id="storeFollowers"
+                  type="number"
+                  min="0"
+                  class="w-full rounded border p-2"
+                  placeholder="5000"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="storeChatResponse"
+                  class="mb-1 block text-sm font-medium"
+                  >Persentase Chat Dibalas (%)</label
+                ><input
+                  id="storeChatResponse"
+                  type="number"
+                  min="0"
+                  max="100"
+                  class="w-full rounded border p-2"
+                  placeholder="98"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="storeChatTime"
+                  class="mb-1 block text-sm font-medium"
+                  >Waktu Chat Dibalas</label
+                ><input
+                  id="storeChatTime"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Dalam beberapa jam"
                   required
                 />
               </div>
             </div>
-          </div>
+          </section>
 
-          <div class="md:col-span-2 flex justify-center py-4">
+          <section
+            aria-labelledby="specification-heading"
+            class="rounded-lg border bg-white p-4 sm:p-5"
+          >
+            <h2 id="specification-heading" class="mb-5 text-base font-semibold">
+              3. Spesifikasi Produk
+            </h2>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
+                <label
+                  for="productCategory"
+                  class="mb-1 block text-sm font-medium"
+                  >Kategori</label
+                ><input
+                  id="productCategory"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Fashion Pria"
+                  required
+                />
+              </div>
+              <div>
+                <label for="productStock" class="mb-1 block text-sm font-medium"
+                  >Stok Tersedia</label
+                ><input
+                  id="productStock"
+                  type="number"
+                  min="0"
+                  class="w-full rounded border bg-background p-2"
+                  placeholder="Dihitung dari stok variasi"
+                  readonly
+                />
+              </div>
+              <div>
+                <label for="productBrand" class="mb-1 block text-sm font-medium"
+                  >Merek</label
+                ><input
+                  id="productBrand"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="No Brand"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productPattern"
+                  class="mb-1 block text-sm font-medium"
+                  >Motif</label
+                ><input
+                  id="productPattern"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Polos"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productOrigin"
+                  class="mb-1 block text-sm font-medium"
+                  >Asal Produk</label
+                ><input
+                  id="productOrigin"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Indonesia"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productMaterial"
+                  class="mb-1 block text-sm font-medium"
+                  >Bahan</label
+                ><input
+                  id="productMaterial"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Katun"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="productShippedFrom"
+                  class="mb-1 block text-sm font-medium"
+                  >Dikirim Dari</label
+                ><input
+                  id="productShippedFrom"
+                  type="text"
+                  class="w-full rounded border p-2"
+                  placeholder="Jakarta Utara"
+                  required
+                />
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3">
+                <label
+                  for="productDescription"
+                  class="mb-1 block text-sm font-medium"
+                  >Deskripsi</label
+                ><textarea
+                  id="productDescription"
+                  rows="5"
+                  class="w-full rounded border p-2"
+                  placeholder="Tulis deskripsi produk..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+          </section>
+
+          <section
+            aria-labelledby="image-settings-heading"
+            class="rounded-lg border bg-white p-4 sm:p-5"
+          >
+            <h2
+              id="image-settings-heading"
+              class="mb-5 text-base font-semibold"
+            >
+              4. Foto dan Pengaturan Produk
+            </h2>
+            <div>
+              <label for="productImages" class="mb-1 block text-sm font-medium"
+                >Foto Produk (maksimal 5)</label
+              >
+              <input
+                id="productImages"
+                type="file"
+                accept="image/*"
+                multiple
+                class="w-full rounded border p-2"
+                required
+              />
+              <div
+                id="productImagePreview"
+                class="mt-3 flex flex-wrap gap-3"
+              ></div>
+            </div>
+            <div
+              class="mt-1 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+            >
+              <label class="flex items-center gap-2 text-sm font-medium"
+                ><input
+                  id="productFlashSale"
+                  type="checkbox"
+                  class="h-4 w-4 accent-primary"
+                />Termasuk Flash Sale</label
+              >
+              <div class="w-full sm:max-w-xs">
+                <label
+                  for="productStatus"
+                  class="mb-1 block text-sm font-medium"
+                  >Status Produk</label
+                ><select
+                  id="productStatus"
+                  class="w-full rounded border p-2"
+                  required
+                >
+                  <option value="active">Aktif</option>
+                  <option value="inactive">Nonaktif</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <div class="flex flex-col justify-center gap-3 pb-2 sm:flex-row">
+            <button
+              type="button"
+              id="resetProductButton"
+              class="rounded border bg-white px-5 py-2 font-medium hover:bg-background"
+            >
+              Reset Form
+            </button>
             <button
               type="submit"
               id="submitProductButton"
-              class="px-5 py-2 border rounded"
+              class="rounded bg-content px-5 py-2 font-semibold text-white hover:bg-primary-hover"
             >
               Simpan Produk
             </button>
@@ -205,30 +498,28 @@
         </form>
       </section>
 
-      <section class="bg-white p-5 rounded-lg">
-        <h2 class="text-lg font-semibold mb-4 text-center">Daftar Produk</h2>
-
+      <section class="m-4 rounded-lg bg-white p-4 sm:m-6 sm:p-5">
+        <h2 class="mb-4 text-center text-lg font-semibold">Daftar Produk</h2>
         <div class="overflow-x-auto">
-          <table class="w-full table-fixed text-sm text-left border-collapse">
-            <thead class="text-center">
+          <table class="w-full min-w-225 border-collapse text-left text-sm">
+            <thead class="bg-background text-center">
               <tr>
-                <th class="p-3 border w-10">No</th>
-                <th class="p-3 border">Foto Produk</th>
-                <th class="p-3 border w-30">Nama Produk</th>
-                <th class="p-3 border">Kategori</th>
-                <th class="p-3 border">Harga</th>
-                <th class="p-3 border">Variasi</th>
-                <th class="p-3 border w-20">Terjual</th>
-                <th class="p-3 border w-40">Aksi</th>
+                <th scope="col" class="w-12 border p-3">No</th>
+                <th scope="col" class="w-24 border p-3">Foto</th>
+                <th scope="col" class="border p-3">Nama Produk</th>
+                <th scope="col" class="border p-3">Kategori</th>
+                <th scope="col" class="border p-3">Harga</th>
+                <th scope="col" class="border p-3">Variasi</th>
+                <th scope="col" class="border p-3">Terjual</th>
+                <th scope="col" class="border p-3">Flash Sale</th>
+                <th scope="col" class="w-40 border p-3">Aksi</th>
               </tr>
             </thead>
-
             <tbody id="productTableBody"></tbody>
           </table>
         </div>
       </section>
     </main>
-
     <script src="script.js"></script>
   </body>
 </html>
