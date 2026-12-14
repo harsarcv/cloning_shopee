@@ -13,6 +13,7 @@ let imageFolderHandle = null;
 
 let products = JSON.parse(localStorage.getItem("products")) || [];
 let editProductId = null;
+let existingProductImages = [];
 
 if (selectImageFolderButton) {
   selectImageFolderButton.addEventListener("click", async function () {
@@ -39,6 +40,59 @@ if (selectImageFolderButton) {
       }
     }
   });
+}
+
+//
+
+async function getProductImageFolder() {
+  if (!imageFolderHandle) {
+    alert("Pilih folder proyek terlebih dahulu!");
+    return null;
+  }
+
+  const assetsFolder = await imageFolderHandle.getDirectoryHandle("assets", {
+    create: true,
+  });
+
+  const productFolder = await assetsFolder.getDirectoryHandle("produk", {
+    create: true,
+  });
+
+  return productFolder;
+}
+
+//
+
+async function saveProductImages(files) {
+  const productFolder = await getProductImageFolder();
+
+  if (!productFolder) {
+    return [];
+  }
+
+  const savedImages = [];
+
+  for (const file of files) {
+    const fileExtension = file.name.split(".").pop();
+
+    const fileName = `produk-${Date.now()}-${Math.random()
+      .toString(36)
+      .slice(2, 7)}.${fileExtension}`;
+
+    const fileHandle = await productFolder.getFileHandle(fileName, {
+      create: true,
+    });
+
+    const writable = await fileHandle.createWritable();
+
+    await writable.write(file);
+
+    await writable.close();
+
+    savedImages.push(`assets/produk/${fileName}`);
+  }
+
+  return savedImages;
 }
 
 //
@@ -95,8 +149,37 @@ if (productImages && productImagePreview) {
 //
 
 if (productForm) {
-  productForm.addEventListener("submit", function (event) {
+  productForm.addEventListener("submit", async function (event) {
     event.preventDefault();
+
+    const newFiles = Array.from(productImages.files);
+
+    let savedImages = existingProductImages;
+
+    if (newFiles.length > 0) {
+      if (!imageFolderHandle) {
+        alert("Pilih folder proyek terlebih dahulu!");
+        return;
+      }
+
+      if (newFiles.length > 5) {
+        alert("Maksimal upload 5 gambar!");
+        return;
+      }
+
+      try {
+        savedImages = await saveProductImages(newFiles);
+      } catch (error) {
+        console.error("Gagal menyimpan gambar:", error);
+        alert("Gagal menyimpan gambar produk!");
+        return;
+      }
+    }
+
+    if (savedImages.length === 0) {
+      alert("Silakan pilih minimal 1 gambar produk!");
+      return;
+    }
 
     const product = {
       id: editProductId || Date.now(),
@@ -107,6 +190,7 @@ if (productForm) {
         Number(document.getElementById("productOriginalPrice").value) || 0,
       sold: Number(document.getElementById("productSold").value) || 0,
       description: document.getElementById("productDescription").value,
+      images: savedImages,
       variants: [
         {
           color: document.querySelector(".variant-color").value,
@@ -124,7 +208,10 @@ if (productForm) {
         return item.id === editProductId;
       });
 
-      products[index] = product;
+      if (index !== -1) {
+        products[index] = product;
+      }
+
       alert("Produk berhasil diperbarui!");
     }
 
@@ -231,20 +318,29 @@ function editProduct(id) {
   document.getElementById("productPrice").value = product.price;
   document.getElementById("productOriginalPrice").value = product.originalPrice;
   document.getElementById("productSold").value = product.sold;
+
   document.getElementById("productDescription").value = product.description;
 
   document.querySelector(".variant-color").value = product.variants[0].color;
+
   document.querySelector(".variant-size").value = product.variants[0].size;
+
   document.querySelector(".variant-stock").value = product.variants[0].stock;
 
+  existingProductImages = product.images || [];
+
+  productImages.value = "";
   productImagePreview.innerHTML = "";
 
-  const img = document.createElement("img");
+  existingProductImages.forEach(function (imagePath) {
+    const img = document.createElement("img");
 
-  img.src = product.images[0];
-  img.className = "w-24 h-24 object-cover rounded border";
+    img.src = imagePath;
+    img.alt = product.name;
+    img.className = "w-24 h-24 object-cover rounded border";
 
-  productImagePreview.appendChild(img);
+    productImagePreview.appendChild(img);
+  });
 
   submitProductButton.textContent = "Simpan Perubahan";
 
@@ -259,6 +355,8 @@ function resetForm() {
   productForm.reset();
 
   productImagePreview.innerHTML = "";
+
+  existingProductImages = [];
 
   editProductId = null;
 
