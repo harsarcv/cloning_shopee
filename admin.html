@@ -435,39 +435,65 @@
             >
               4. Foto dan Pengaturan Produk
             </h2>
+
             <div>
-              <label for="productImages" class="mb-1 block text-sm font-medium"
-                >Foto Produk (maksimal 5)</label
-              >
+              <label for="productImages" class="mb-1 block text-sm font-medium">
+                Foto Produk (maksimal 5)
+              </label>
+
               <input
                 id="productImages"
                 type="file"
                 accept="image/*"
                 multiple
                 class="w-full rounded border p-2"
-                required
               />
+
+              <p class="mt-1 text-xs text-gray-500">
+                Pilih maksimal 5 foto produk dengan format gambar.
+              </p>
+
               <div
                 id="productImagePreview"
                 class="mt-3 flex flex-wrap gap-3"
               ></div>
             </div>
+
+            <div class="mt-4 flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                id="selectImageFolderButton"
+                class="rounded border px-4 py-2 text-sm font-medium hover:bg-background"
+              >
+                Pilih Folder Proyek
+              </button>
+
+              <p id="selectedFolderName" class="text-sm text-gray-500">
+                Belum ada folder dipilih
+              </p>
+            </div>
+
             <div
-              class="mt-1 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+              class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
             >
-              <label class="flex items-center gap-2 text-sm font-medium"
-                ><input
+              <label class="flex items-center gap-2 text-sm font-medium">
+                <input
                   id="productFlashSale"
                   type="checkbox"
                   class="h-4 w-4 accent-primary"
-                />Termasuk Flash Sale</label
-              >
+                />
+                Termasuk Flash Sale
+              </label>
+
               <div class="w-full sm:max-w-xs">
                 <label
                   for="productStatus"
                   class="mb-1 block text-sm font-medium"
-                  >Status Produk</label
-                ><select
+                >
+                  Status Produk
+                </label>
+
+                <select
                   id="productStatus"
                   class="w-full rounded border p-2"
                   required

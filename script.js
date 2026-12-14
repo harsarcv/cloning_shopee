@@ -3,9 +3,43 @@ const productImages = document.getElementById("productImages");
 const productImagePreview = document.getElementById("productImagePreview");
 const productTableBody = document.getElementById("productTableBody");
 const submitProductButton = document.getElementById("submitProductButton");
+const selectImageFolderButton = document.getElementById(
+  "selectImageFolderButton",
+);
+
+const selectedFolderName = document.getElementById("selectedFolderName");
+
+let imageFolderHandle = null;
 
 let products = JSON.parse(localStorage.getItem("products")) || [];
 let editProductId = null;
+
+if (selectImageFolderButton) {
+  selectImageFolderButton.addEventListener("click", async function () {
+    if (!window.showDirectoryPicker) {
+      alert("Browser tidak mendukung fitur pemilihan folder.");
+      return;
+    }
+
+    try {
+      imageFolderHandle = await window.showDirectoryPicker({
+        mode: "readwrite",
+      });
+
+      selectedFolderName.innerHTML = `
+        <span class=" font-medium">
+          ${imageFolderHandle.name}
+        </span>
+      `;
+    } catch (error) {
+      console.error("Error memilih folder:", error);
+
+      if (error.name !== "AbortError") {
+        alert("Gagal memilih folder proyek.");
+      }
+    }
+  });
+}
 
 //
 
