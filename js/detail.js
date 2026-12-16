@@ -396,5 +396,56 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  const buyNowButton = Array.from(document.querySelectorAll("button")).find(
+    function (button) {
+      return button.textContent.trim() === "Beli Sekarang";
+    },
+  );
+
+  if (buyNowButton) {
+    buyNowButton.addEventListener("click", function () {
+      if (maxStock <= 0) {
+        alert("Maaf, stok produk sedang habis.");
+        return;
+      }
+
+      const selectedColor = getSelectedVariant("warna");
+      const selectedSize = getSelectedVariant("ukuran");
+
+      const availableColors = product.variants?.colors || [];
+      const availableSizes = product.variants?.sizes || [];
+
+      if (availableColors.length > 0 && !selectedColor) {
+        alert("Silakan pilih warna produk terlebih dahulu.");
+        return;
+      }
+
+      if (availableSizes.length > 0 && !selectedSize) {
+        alert("Silakan pilih ukuran produk terlebih dahulu.");
+        return;
+      }
+
+      if (quantity < 1 || quantity > maxStock) {
+        alert("Jumlah pesanan melebihi stok yang tersedia.");
+        return;
+      }
+
+      const buyNowItem = {
+        productId: product.id,
+        name: product.name,
+        price: Number(product.price),
+        image: product.images?.[0] || "",
+        color: selectedColor,
+        size: selectedSize,
+        quantity: quantity,
+        stock: maxStock,
+      };
+
+      localStorage.setItem("buyNowItem", JSON.stringify(buyNowItem));
+
+      alert("Produk berhasil disiapkan untuk pembelian!");
+    });
+  }
+
   updateCartCount();
 });

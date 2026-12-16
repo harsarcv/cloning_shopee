@@ -11,7 +11,6 @@ document.addEventListener("DOMContentLoaded", function () {
   const resetProductButton = document.getElementById("resetProductButton");
   const productStockInput = document.getElementById("productStock");
   const variantStockInput = document.getElementById("variantStock");
-  const cartCount = document.getElementById("cartCount");
 
   if (!productForm) return;
 
@@ -295,6 +294,10 @@ document.addEventListener("DOMContentLoaded", function () {
         </td>
 
         <td class="border p-3 text-center">
+          ${escapeHtml(product.stock ?? 0)}
+        </td>
+
+        <td class="border p-3 text-center">
           ${product.isFlashSale ? "Ya" : "Tidak"}
         </td>
 
@@ -349,15 +352,6 @@ document.addEventListener("DOMContentLoaded", function () {
     variantStockInput.addEventListener("input", function () {
       productStockInput.value = variantStockInput.value;
     });
-  }
-
-  if (cartCount) {
-    try {
-      const cart = JSON.parse(localStorage.getItem("cart") || "[]");
-      cartCount.textContent = Array.isArray(cart) ? cart.length : 0;
-    } catch (error) {
-      cartCount.textContent = "0";
-    }
   }
 
   productForm.addEventListener("submit", async function (event) {

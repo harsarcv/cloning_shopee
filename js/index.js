@@ -86,7 +86,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       item.innerHTML = `
         <article class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong">
-          <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
+          <a href="detail.html?id=${encodeURIComponent(product.id)}" class="block">
             <div class="relative">
               ${getProductImage(product)}
               ${
@@ -156,7 +156,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       item.innerHTML = `
       <article>
-        <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
+        <a href="detail.html?id=${encodeURIComponent(product.id)}" class="block">
           <div class="relative">
             ${getProductImage(product)}
 
@@ -218,7 +218,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       item.innerHTML = `
         <article class="border border-border rounded-md overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-md hover:border-border-strong">
-          <a href="post.html?id=${encodeURIComponent(product.id)}" class="block">
+          <a href="detail.html?id=${encodeURIComponent(product.id)}" class="block">
             <div class="relative">
               ${getProductImage(product)}
 
