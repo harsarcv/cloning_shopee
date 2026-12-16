@@ -152,7 +152,7 @@ document.addEventListener("DOMContentLoaded", function () {
       input.name = name;
       input.value = value;
       input.className = "peer sr-only";
-      input.checked = index === 0;
+      input.checked = false;
 
       const span = document.createElement("span");
 
@@ -300,4 +300,101 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
   });
+
+  const addToCartButton = Array.from(document.querySelectorAll("button")).find(
+    function (button) {
+      return button.textContent.trim() === "Masukkan Keranjang";
+    },
+  );
+
+  const cartCountElement = document.getElementById("cartCount");
+
+  function getCart() {
+    return JSON.parse(localStorage.getItem("cart") || "[]");
+  }
+
+  function updateCartCount() {
+    const cart = getCart();
+
+    const totalVariations = cart.length;
+
+    if (cartCountElement) {
+      cartCountElement.textContent = totalVariations;
+    }
+  }
+
+  function getSelectedVariant(name) {
+    const selected = document.querySelector(
+      'input[name="' + name + '"]:checked',
+    );
+
+    return selected ? selected.value : "";
+  }
+
+  if (addToCartButton) {
+    addToCartButton.addEventListener("click", function () {
+      if (maxStock <= 0) {
+        alert("Maaf, stok produk sedang habis.");
+        return;
+      }
+
+      const selectedColor = getSelectedVariant("warna");
+      const selectedSize = getSelectedVariant("ukuran");
+
+      const availableColors = product.variants?.colors || [];
+      const availableSizes = product.variants?.sizes || [];
+
+      if (availableColors.length > 0 && !selectedColor) {
+        alert("Silakan pilih warna produk terlebih dahulu.");
+        return;
+      }
+
+      if (availableSizes.length > 0 && !selectedSize) {
+        alert("Silakan pilih ukuran produk terlebih dahulu.");
+        return;
+      }
+
+      if (quantity < 1 || quantity > maxStock) {
+        alert("Jumlah pesanan melebihi stok yang tersedia.");
+        return;
+      }
+
+      const cart = getCart();
+
+      const existingItem = cart.find(function (item) {
+        return (
+          Number(item.productId) === Number(product.id) &&
+          item.color === selectedColor &&
+          item.size === selectedSize
+        );
+      });
+
+      if (existingItem) {
+        if (existingItem.quantity + quantity > maxStock) {
+          alert("Jumlah produk di keranjang melebihi stok tersedia.");
+          return;
+        }
+
+        existingItem.quantity += quantity;
+      } else {
+        cart.push({
+          productId: product.id,
+          name: product.name,
+          price: Number(product.price),
+          image: product.images?.[0] || "",
+          color: selectedColor,
+          size: selectedSize,
+          quantity: quantity,
+          stock: maxStock,
+        });
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+      updateCartCount();
+
+      alert("Produk berhasil ditambahkan ke keranjang!");
+    });
+  }
+
+  updateCartCount();
 });
