@@ -203,6 +203,7 @@ document.addEventListener("DOMContentLoaded", function () {
     mainImage.src = urls[0];
     mainImage.alt = product.name || "Foto produk";
     thumbnails.innerHTML = "";
+    thumbnails.style.gridTemplateColumns = `repeat(${urls.length}, minmax(0, 1fr))`;
 
     urls.forEach(function (url, index) {
       const image = document.createElement("img");
