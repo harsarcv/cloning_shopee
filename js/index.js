@@ -230,8 +230,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 ${formatCount(product.sold)} terjual
               </p>
             </div>
-
-            <h3 class="mt-2 sm:mt-5 p-2 text-xs sm:text-sm lg:text-base font-semibold text-content-secondary line-clamp-2">
+            <h3 class="mt-2 mb-4 sm:mt-4 px-2 text-xs sm:text-sm font-semibold text-content-secondary line-clamp-2 h-9 sm:h-10 overflow-hidden leading-4 sm:leading-5">
               ${escapeHtml(product.name)}
             </h3>
 
